@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-11-29, 10:02:00](https://soylentnews.org/article.pl?sid=26/11/27/151255&from=rss) - [Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients](https://soylentnews.org/article.pl?sid=26/11/27/151255&from=rss)
 * [2026-11-29, 05:18:00](https://soylentnews.org/article.pl?sid=26/11/27/150210&from=rss) - [Wyoming Uranium Operation Shuts Down After Cyberattack](https://soylentnews.org/article.pl?sid=26/11/27/150210&from=rss)
 * [2026-11-29, 00:37:00](https://soylentnews.org/article.pl?sid=26/11/27/1458208&from=rss) - [Half Of NASA's Aging Mars Fleet Knocked Offline By Technical Issues](https://soylentnews.org/article.pl?sid=26/11/27/1458208&from=rss)
 * [2026-11-28, 19:49:00](https://soylentnews.org/article.pl?sid=26/11/26/1851219&from=rss) - [SpaceX Gets FCC Approval To Deploy 1 Million Satellites For Its AI Orbital Data Center](https://soylentnews.org/article.pl?sid=26/11/26/1851219&from=rss)
@@ -49,7 +50,6 @@
 * [2026-11-20, 12:08:00](https://soylentnews.org/article.pl?sid=26/11/20/032203&from=rss) - [San Diego Dumps Both Flock Cameras and Smart Streetlights](https://soylentnews.org/article.pl?sid=26/11/20/032203&from=rss)
 * [2026-11-20, 07:25:00](https://soylentnews.org/article.pl?sid=26/11/20/0257234&from=rss) - [Yet Another Satellite Company is Jockeying for a Rocket—but This One Makes Sense](https://soylentnews.org/article.pl?sid=26/11/20/0257234&from=rss)
 * [2026-11-20, 02:32:00](https://soylentnews.org/article.pl?sid=26/11/20/0254236&from=rss) - [Waymo Taken Off the Freeways](https://soylentnews.org/article.pl?sid=26/11/20/0254236&from=rss)
-* [2026-11-19, 21:53:00](https://soylentnews.org/article.pl?sid=26/11/18/1520239&from=rss) - [Microsoft's 2026 Cloud Outage Exposes the Risks of Centralised Infrastructure](https://soylentnews.org/article.pl?sid=26/11/18/1520239&from=rss)
 
 ## [Archives](archives/index.md)
 
