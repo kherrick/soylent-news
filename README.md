@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-11-30, 00:16:00](https://soylentnews.org/article.pl?sid=26/11/29/0127223&from=rss) - [AMD Grabs Over 40% of New TOP500 List for Supercomputers, Up 14% Since Last Year](https://soylentnews.org/article.pl?sid=26/11/29/0127223&from=rss)
 * [2026-11-29, 19:30:00](https://soylentnews.org/article.pl?sid=26/11/27/1512211&from=rss) - [Amazon Discovers Falcon 9 And Ariane 6 Can Deliver When Nobody Else Can](https://soylentnews.org/article.pl?sid=26/11/27/1512211&from=rss)
 * [2026-11-29, 14:46:00](https://soylentnews.org/politics/article.pl?sid=26/11/27/159219&from=rss) - [Intel Faced A Choice: Give Trump 10% Or Face The Consequences](https://soylentnews.org/politics/article.pl?sid=26/11/27/159219&from=rss)
 * [2026-11-29, 10:02:00](https://soylentnews.org/article.pl?sid=26/11/27/151255&from=rss) - [Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients](https://soylentnews.org/article.pl?sid=26/11/27/151255&from=rss)
@@ -49,7 +50,6 @@
 * [2026-11-21, 02:23:00](https://soylentnews.org/article.pl?sid=26/11/20/0634210&from=rss) - [Anthropic IPO Successful](https://soylentnews.org/article.pl?sid=26/11/20/0634210&from=rss)
 * [2026-11-20, 21:35:00](https://soylentnews.org/article.pl?sid=26/11/20/037206&from=rss) - [California Sues OpenAI to Stop \"Public Nuisance\" of Out-of-Control AI Agents](https://soylentnews.org/article.pl?sid=26/11/20/037206&from=rss)
 * [2026-11-20, 16:53:00](https://soylentnews.org/article.pl?sid=26/11/20/035234&from=rss) - [GPU Giants Throw HPC Users Some Tasty Crumbs](https://soylentnews.org/article.pl?sid=26/11/20/035234&from=rss)
-* [2026-11-20, 12:08:00](https://soylentnews.org/article.pl?sid=26/11/20/032203&from=rss) - [San Diego Dumps Both Flock Cameras and Smart Streetlights](https://soylentnews.org/article.pl?sid=26/11/20/032203&from=rss)
 
 ## [Archives](archives/index.md)
 
