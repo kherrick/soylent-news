@@ -4,5 +4,6 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 09:49:00](https://soylentnews.org/article.pl?sid=26/11/29/0140228&from=rss) - [New York State Bans AI Chatbot Toys for Kids](https://soylentnews.org/article.pl?sid=26/11/29/0140228&from=rss)
 * [2026-11-30, 05:05:00](https://soylentnews.org/article.pl?sid=26/11/29/0137220&from=rss) - [What's Going on With the Riemann Hypothesis?](https://soylentnews.org/article.pl?sid=26/11/29/0137220&from=rss)
 * [2026-11-30, 00:16:00](https://soylentnews.org/article.pl?sid=26/11/29/0127223&from=rss) - [AMD Grabs Over 40% of New TOP500 List for Supercomputers, Up 14% Since Last Year](https://soylentnews.org/article.pl?sid=26/11/29/0127223&from=rss)
