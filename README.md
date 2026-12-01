@@ -1,5 +1,10 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-01, 19:09:00](https://soylentnews.org/article.pl?sid=26/12/01/0121253&from=rss) - [\"Trump Was In Bed With Jensen\": Critics Balk At Huang's Wish To Return To Nvidia](https://soylentnews.org/article.pl?sid=26/12/01/0121253&from=rss)
+* [2026-12-01, 14:23:00](https://soylentnews.org/article.pl?sid=26/11/30/1255237&from=rss) - [The World's Fastest Computers Have a Problem: Keeping the Work Running](https://soylentnews.org/article.pl?sid=26/11/30/1255237&from=rss)
+* [2026-12-01, 09:35:00](https://soylentnews.org/article.pl?sid=26/11/30/1247223&from=rss) - [Bill For Birmingham's Oracle (UK) Debacle Reaches £128M](https://soylentnews.org/article.pl?sid=26/11/30/1247223&from=rss)
+* [2026-12-01, 09:20:00](https://soylentnews.org/article.pl?sid=26/12/01/0137236&from=rss) - [Nvidia Pressured To Release Trump Transcript Before Congress Grills Jensen Huang](https://soylentnews.org/article.pl?sid=26/12/01/0137236&from=rss)
+* [2026-12-01, 04:50:00](https://soylentnews.org/article.pl?sid=26/11/30/1241233&from=rss) - [Restricted NVIDIA Chips Were Installed At A Chinese Data Center Linked To Alice Huang](https://soylentnews.org/article.pl?sid=26/11/30/1241233&from=rss)
 * [2026-12-01, 00:07:00](https://soylentnews.org/article.pl?sid=26/11/29/021226&from=rss) - [UK Government Rejects National Consultation on AI Datacenters](https://soylentnews.org/article.pl?sid=26/11/29/021226&from=rss)
 * [2026-11-30, 19:18:00](https://soylentnews.org/article.pl?sid=26/11/29/0153201&from=rss) - [We Shot a Ship Into an Asteroid to See If It Would Move. See the First Images of the Impact](https://soylentnews.org/article.pl?sid=26/11/29/0153201&from=rss)
 * [2026-11-30, 14:32:00](https://soylentnews.org/article.pl?sid=26/11/29/0142256&from=rss) - [AI Breaks Encryption?](https://soylentnews.org/article.pl?sid=26/11/29/0142256&from=rss)
@@ -45,11 +50,6 @@
 * [2026-11-22, 21:01:00](https://soylentnews.org/article.pl?sid=26/11/21/152254&from=rss) - [Astronomers Watched A Star Spiral To Its Death Inside A Giant Companion](https://soylentnews.org/article.pl?sid=26/11/21/152254&from=rss)
 * [2026-11-22, 16:14:00](https://soylentnews.org/article.pl?sid=26/11/21/1455241&from=rss) - [SpaceX's Starshield Troubles In Ukraine Could Threaten Its Broader Military Business](https://soylentnews.org/article.pl?sid=26/11/21/1455241&from=rss)
 * [2026-11-22, 11:31:00](https://soylentnews.org/article.pl?sid=26/11/21/1453202&from=rss) - [AI Boom Threatens Circuit Board Crunch To Rival Pandemic-Era Chip Shortage](https://soylentnews.org/article.pl?sid=26/11/21/1453202&from=rss)
-* [2026-11-22, 06:44:00](https://soylentnews.org/article.pl?sid=26/11/21/1450229&from=rss) - [Claude Fable 5.2 Creates Stunning Underwater World in Just 97 KB, Runs at 180 FPS on an RTX 5070 Ti ](https://soylentnews.org/article.pl?sid=26/11/21/1450229&from=rss)
-* [2026-11-22, 01:58:00](https://soylentnews.org/article.pl?sid=26/11/21/1441239&from=rss) - [America's Hyperscale Bit Barns Draw As Much Power As Entire States](https://soylentnews.org/article.pl?sid=26/11/21/1441239&from=rss)
-* [2026-11-21, 21:17:00](https://soylentnews.org/article.pl?sid=26/11/20/1411222&from=rss) - [IoT and the Subscription Madness](https://soylentnews.org/article.pl?sid=26/11/20/1411222&from=rss)
-* [2026-11-21, 16:37:00](https://soylentnews.org/article.pl?sid=26/11/20/0658232&from=rss) - [PostgreSQL Patches 52 Security Holes, Sends Version 14 Into Retirement](https://soylentnews.org/article.pl?sid=26/11/20/0658232&from=rss)
-* [2026-11-21, 14:00:00](https://soylentnews.org/article.pl?sid=26/11/20/0652240&from=rss) - [US Route 66 Turns 100 Years Old](https://soylentnews.org/article.pl?sid=26/11/20/0652240&from=rss)
 
 ## [Archives](archives/index.md)
 
