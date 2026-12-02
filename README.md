@@ -1,5 +1,9 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-02, 14:08:00](https://soylentnews.org/article.pl?sid=26/12/01/0138249&from=rss) - [Music Can Enhance the Flavor of Your Food](https://soylentnews.org/article.pl?sid=26/12/01/0138249&from=rss)
+* [2026-12-02, 09:24:00](https://soylentnews.org/article.pl?sid=26/12/01/0145212&from=rss) - [When Should We Listen for Alien Signals? Scientists Turn to Game Theory](https://soylentnews.org/article.pl?sid=26/12/01/0145212&from=rss)
+* [2026-12-02, 04:35:00](https://soylentnews.org/article.pl?sid=26/12/01/0129218&from=rss) - [Signal Slams Door On Prying AI Agents To Protect Privacy](https://soylentnews.org/article.pl?sid=26/12/01/0129218&from=rss)
+* [2026-12-01, 23:54:00](https://soylentnews.org/article.pl?sid=26/12/01/0124242&from=rss) - [Why Do Blind People and Musicians Hear Pitch Better?](https://soylentnews.org/article.pl?sid=26/12/01/0124242&from=rss)
 * [2026-12-01, 19:09:00](https://soylentnews.org/article.pl?sid=26/12/01/0121253&from=rss) - [\"Trump Was In Bed With Jensen\": Critics Balk At Huang's Wish To Return To Nvidia](https://soylentnews.org/article.pl?sid=26/12/01/0121253&from=rss)
 * [2026-12-01, 14:23:00](https://soylentnews.org/article.pl?sid=26/11/30/1255237&from=rss) - [The World's Fastest Computers Have a Problem: Keeping the Work Running](https://soylentnews.org/article.pl?sid=26/11/30/1255237&from=rss)
 * [2026-12-01, 09:35:00](https://soylentnews.org/article.pl?sid=26/11/30/1247223&from=rss) - [Bill For Birmingham's Oracle (UK) Debacle Reaches £128M](https://soylentnews.org/article.pl?sid=26/11/30/1247223&from=rss)
@@ -46,10 +50,6 @@
 * [2026-11-23, 16:05:00](https://soylentnews.org/article.pl?sid=26/11/22/0440208&from=rss) - ['Not Rocket Surgery':  Researcher Who Found Six Danfoss Fridge Controller Zero-Days in Under an Hour](https://soylentnews.org/article.pl?sid=26/11/22/0440208&from=rss)
 * [2026-11-23, 11:16:00](https://soylentnews.org/article.pl?sid=26/11/22/0433227&from=rss) - [Prisons Get OK to Jam Contraband Phones. CTIA Says Nearby Phones Will be Jammed Too.](https://soylentnews.org/article.pl?sid=26/11/22/0433227&from=rss)
 * [2026-11-23, 06:31:00](https://soylentnews.org/article.pl?sid=26/11/22/0422237&from=rss) - [Detonating a Huge Pile of Lead Azide. Really.](https://soylentnews.org/article.pl?sid=26/11/22/0422237&from=rss)
-* [2026-11-23, 01:50:00](https://soylentnews.org/article.pl?sid=26/11/22/0314217&from=rss) - [Tiny e-Readers + FOSS Software](https://soylentnews.org/article.pl?sid=26/11/22/0314217&from=rss)
-* [2026-11-22, 21:01:00](https://soylentnews.org/article.pl?sid=26/11/21/152254&from=rss) - [Astronomers Watched A Star Spiral To Its Death Inside A Giant Companion](https://soylentnews.org/article.pl?sid=26/11/21/152254&from=rss)
-* [2026-11-22, 16:14:00](https://soylentnews.org/article.pl?sid=26/11/21/1455241&from=rss) - [SpaceX's Starshield Troubles In Ukraine Could Threaten Its Broader Military Business](https://soylentnews.org/article.pl?sid=26/11/21/1455241&from=rss)
-* [2026-11-22, 11:31:00](https://soylentnews.org/article.pl?sid=26/11/21/1453202&from=rss) - [AI Boom Threatens Circuit Board Crunch To Rival Pandemic-Era Chip Shortage](https://soylentnews.org/article.pl?sid=26/11/21/1453202&from=rss)
 
 ## [Archives](archives/index.md)
 
