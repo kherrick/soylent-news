@@ -1,5 +1,10 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-03, 13:56:00](https://soylentnews.org/article.pl?sid=26/12/02/0217227&from=rss) - [Reuters: Hackers Breach US Air Force's Cloud Computing Platform](https://soylentnews.org/article.pl?sid=26/12/02/0217227&from=rss)
+* [2026-12-03, 09:04:00](https://soylentnews.org/article.pl?sid=26/12/02/0215237&from=rss) - [After 15 Months With GrapheneOS, I Won't Go Back to Stock Android](https://soylentnews.org/article.pl?sid=26/12/02/0215237&from=rss)
+* [2026-12-03, 04:27:00](https://soylentnews.org/article.pl?sid=26/12/02/029202&from=rss) - [Quantum: 'Five Years, That's All We Got…'](https://soylentnews.org/article.pl?sid=26/12/02/029202&from=rss)
+* [2026-12-02, 23:56:00](https://soylentnews.org/article.pl?sid=26/12/02/026257&from=rss) - [Researchers Thread the World's First Touchscreen Into a Garment](https://soylentnews.org/article.pl?sid=26/12/02/026257&from=rss)
+* [2026-12-02, 18:50:00](https://soylentnews.org/article.pl?sid=26/12/01/0143224&from=rss) - [Homo Erectus Lived In The Rainforest Alongside Denisovans](https://soylentnews.org/article.pl?sid=26/12/01/0143224&from=rss)
 * [2026-12-02, 14:08:00](https://soylentnews.org/article.pl?sid=26/12/01/0138249&from=rss) - [Music Can Enhance the Flavor of Your Food](https://soylentnews.org/article.pl?sid=26/12/01/0138249&from=rss)
 * [2026-12-02, 09:24:00](https://soylentnews.org/article.pl?sid=26/12/01/0145212&from=rss) - [When Should We Listen for Alien Signals? Scientists Turn to Game Theory](https://soylentnews.org/article.pl?sid=26/12/01/0145212&from=rss)
 * [2026-12-02, 04:35:00](https://soylentnews.org/article.pl?sid=26/12/01/0129218&from=rss) - [Signal Slams Door On Prying AI Agents To Protect Privacy](https://soylentnews.org/article.pl?sid=26/12/01/0129218&from=rss)
@@ -45,11 +50,6 @@
 * [2026-11-24, 15:59:00](https://soylentnews.org/article.pl?sid=26/11/24/0134245&from=rss) - [Hackers Are Using AI To Speed Through Cyberattacks, FBI Warns](https://soylentnews.org/article.pl?sid=26/11/24/0134245&from=rss)
 * [2026-11-24, 11:07:00](https://soylentnews.org/article.pl?sid=26/11/24/0128211&from=rss) - [Study Identifies World's First Corporate Psychopath](https://soylentnews.org/article.pl?sid=26/11/24/0128211&from=rss)
 * [2026-11-24, 06:25:00](https://soylentnews.org/breakingnews/article.pl?sid=26/11/24/0126258&from=rss) - [Climate Change Summit Collapses](https://soylentnews.org/breakingnews/article.pl?sid=26/11/24/0126258&from=rss)
-* [2026-11-24, 01:37:00](https://soylentnews.org/article.pl?sid=26/11/22/0450245&from=rss) - [OpenAI Sued by California After Admitting to 80 Loss-of-Control Incidents](https://soylentnews.org/article.pl?sid=26/11/22/0450245&from=rss)
-* [2026-11-23, 20:51:00](https://soylentnews.org/article.pl?sid=26/11/22/0442228&from=rss) - [The Riemann Hypothesis Has Been Proved After 167 Years](https://soylentnews.org/article.pl?sid=26/11/22/0442228&from=rss)
-* [2026-11-23, 16:05:00](https://soylentnews.org/article.pl?sid=26/11/22/0440208&from=rss) - ['Not Rocket Surgery':  Researcher Who Found Six Danfoss Fridge Controller Zero-Days in Under an Hour](https://soylentnews.org/article.pl?sid=26/11/22/0440208&from=rss)
-* [2026-11-23, 11:16:00](https://soylentnews.org/article.pl?sid=26/11/22/0433227&from=rss) - [Prisons Get OK to Jam Contraband Phones. CTIA Says Nearby Phones Will be Jammed Too.](https://soylentnews.org/article.pl?sid=26/11/22/0433227&from=rss)
-* [2026-11-23, 06:31:00](https://soylentnews.org/article.pl?sid=26/11/22/0422237&from=rss) - [Detonating a Huge Pile of Lead Azide. Really.](https://soylentnews.org/article.pl?sid=26/11/22/0422237&from=rss)
 
 ## [Archives](archives/index.md)
 
