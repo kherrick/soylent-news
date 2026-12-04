@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-04, 13:37:00](https://soylentnews.org/article.pl?sid=26/12/02/0359202&from=rss) - [What AI Regulation Could Learn From the Most Hazardous Industries in the World](https://soylentnews.org/article.pl?sid=26/12/02/0359202&from=rss)
 * [2026-12-04, 08:55:00](https://soylentnews.org/article.pl?sid=26/12/02/0346236&from=rss) - [procinsh - Looking Inside Linux Like Ghost in the Shell](https://soylentnews.org/article.pl?sid=26/12/02/0346236&from=rss)
 * [2026-12-04, 04:12:00](https://soylentnews.org/article.pl?sid=26/12/02/0343219&from=rss) - [Password Vaults Code Frozen in Time](https://soylentnews.org/article.pl?sid=26/12/02/0343219&from=rss)
 * [2026-12-03, 23:30:00](https://soylentnews.org/article.pl?sid=26/12/02/0341245&from=rss) - [Phew! AI Hasn't Broken Encryption and Thrown the World Into Chaos](https://soylentnews.org/article.pl?sid=26/12/02/0341245&from=rss)
@@ -49,7 +50,6 @@
 * [2026-11-25, 15:51:00](https://soylentnews.org/article.pl?sid=26/11/25/1338250&from=rss) - [This Could Mess With Thanksgiving, Says VMware As It Drops Third Critical Patch Bundle In A Week](https://soylentnews.org/article.pl?sid=26/11/25/1338250&from=rss)
 * [2026-11-25, 11:04:00](https://soylentnews.org/article.pl?sid=26/11/24/1929217&from=rss) - [Fans Petition For Their Content to Stay On Youtube](https://soylentnews.org/article.pl?sid=26/11/24/1929217&from=rss)
 * [2026-11-25, 06:19:00](https://soylentnews.org/article.pl?sid=26/11/24/0350244&from=rss) - [Software Issues Have Even Reached Mercury As BepiColombo Probe Arrives In Uncertain State](https://soylentnews.org/article.pl?sid=26/11/24/0350244&from=rss)
-* [2026-11-25, 01:29:00](https://soylentnews.org/article.pl?sid=26/11/24/0141251&from=rss) - [Researcher Plants 2M Canaries Into The AI Supply Chain. A Privacy Disaster Surfaced.](https://soylentnews.org/article.pl?sid=26/11/24/0141251&from=rss)
 
 ## [Archives](archives/index.md)
 
