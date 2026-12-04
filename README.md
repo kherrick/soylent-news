@@ -1,5 +1,9 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-04, 08:55:00](https://soylentnews.org/article.pl?sid=26/12/02/0346236&from=rss) - [procinsh - Looking Inside Linux Like Ghost in the Shell](https://soylentnews.org/article.pl?sid=26/12/02/0346236&from=rss)
+* [2026-12-04, 04:12:00](https://soylentnews.org/article.pl?sid=26/12/02/0343219&from=rss) - [Password Vaults Code Frozen in Time](https://soylentnews.org/article.pl?sid=26/12/02/0343219&from=rss)
+* [2026-12-03, 23:30:00](https://soylentnews.org/article.pl?sid=26/12/02/0341245&from=rss) - [Phew! AI Hasn't Broken Encryption and Thrown the World Into Chaos](https://soylentnews.org/article.pl?sid=26/12/02/0341245&from=rss)
+* [2026-12-03, 18:44:00](https://soylentnews.org/article.pl?sid=26/12/02/0336230&from=rss) - [Reading Unreadable Tapes](https://soylentnews.org/article.pl?sid=26/12/02/0336230&from=rss)
 * [2026-12-03, 13:56:00](https://soylentnews.org/article.pl?sid=26/12/02/0217227&from=rss) - [Reuters: Hackers Breach US Air Force's Cloud Computing Platform](https://soylentnews.org/article.pl?sid=26/12/02/0217227&from=rss)
 * [2026-12-03, 09:04:00](https://soylentnews.org/article.pl?sid=26/12/02/0215237&from=rss) - [After 15 Months With GrapheneOS, I Won't Go Back to Stock Android](https://soylentnews.org/article.pl?sid=26/12/02/0215237&from=rss)
 * [2026-12-03, 04:27:00](https://soylentnews.org/article.pl?sid=26/12/02/029202&from=rss) - [Quantum: 'Five Years, That's All We Got…'](https://soylentnews.org/article.pl?sid=26/12/02/029202&from=rss)
@@ -46,10 +50,6 @@
 * [2026-11-25, 11:04:00](https://soylentnews.org/article.pl?sid=26/11/24/1929217&from=rss) - [Fans Petition For Their Content to Stay On Youtube](https://soylentnews.org/article.pl?sid=26/11/24/1929217&from=rss)
 * [2026-11-25, 06:19:00](https://soylentnews.org/article.pl?sid=26/11/24/0350244&from=rss) - [Software Issues Have Even Reached Mercury As BepiColombo Probe Arrives In Uncertain State](https://soylentnews.org/article.pl?sid=26/11/24/0350244&from=rss)
 * [2026-11-25, 01:29:00](https://soylentnews.org/article.pl?sid=26/11/24/0141251&from=rss) - [Researcher Plants 2M Canaries Into The AI Supply Chain. A Privacy Disaster Surfaced.](https://soylentnews.org/article.pl?sid=26/11/24/0141251&from=rss)
-* [2026-11-24, 20:35:00](https://soylentnews.org/article.pl?sid=26/11/24/0136244&from=rss) - [GTA 6 ‘Gone Full Woke’ - Prejudice Against ‘Incel Culture’](https://soylentnews.org/article.pl?sid=26/11/24/0136244&from=rss)
-* [2026-11-24, 15:59:00](https://soylentnews.org/article.pl?sid=26/11/24/0134245&from=rss) - [Hackers Are Using AI To Speed Through Cyberattacks, FBI Warns](https://soylentnews.org/article.pl?sid=26/11/24/0134245&from=rss)
-* [2026-11-24, 11:07:00](https://soylentnews.org/article.pl?sid=26/11/24/0128211&from=rss) - [Study Identifies World's First Corporate Psychopath](https://soylentnews.org/article.pl?sid=26/11/24/0128211&from=rss)
-* [2026-11-24, 06:25:00](https://soylentnews.org/breakingnews/article.pl?sid=26/11/24/0126258&from=rss) - [Climate Change Summit Collapses](https://soylentnews.org/breakingnews/article.pl?sid=26/11/24/0126258&from=rss)
 
 ## [Archives](archives/index.md)
 
