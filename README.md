@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-05, 13:31:00](https://soylentnews.org/article.pl?sid=26/12/03/112217&from=rss) - [Ancient DNA Reveals Where English, German, Scandinavian and Celtic Languages Originated](https://soylentnews.org/article.pl?sid=26/12/03/112217&from=rss)
 * [2026-12-05, 08:46:00](https://soylentnews.org/article.pl?sid=26/12/03/115245&from=rss) - [Nvidia Signs On To Elon Musk’s Space Datacenter Pipe Dream](https://soylentnews.org/article.pl?sid=26/12/03/115245&from=rss)
 * [2026-12-05, 03:55:00](https://soylentnews.org/article.pl?sid=26/12/03/1042251&from=rss) - [Gaia Goldmine: Dormant Blackholes](https://soylentnews.org/article.pl?sid=26/12/03/1042251&from=rss)
 * [2026-12-04, 23:11:00](https://soylentnews.org/article.pl?sid=26/12/03/1034206&from=rss) - [AI Agents Enter the ‘Wet Lab’](https://soylentnews.org/article.pl?sid=26/12/03/1034206&from=rss)
@@ -49,7 +50,6 @@
 * [2026-11-26, 10:46:00](https://soylentnews.org/article.pl?sid=26/11/25/0547245&from=rss) - [NASA May Get $2 Billion Boost as White House Seeks to Accelerate Artemis](https://soylentnews.org/article.pl?sid=26/11/25/0547245&from=rss)
 * [2026-11-26, 06:04:00](https://soylentnews.org/article.pl?sid=26/11/25/0537215&from=rss) - [Everything is Falling Apart, and AI's Fingerprints Are All Over It](https://soylentnews.org/article.pl?sid=26/11/25/0537215&from=rss)
 * [2026-11-26, 03:00:00](https://soylentnews.org/article.pl?sid=26/11/25/1720255&from=rss) - [Happy Thanksgiving To All of Our US Friends](https://soylentnews.org/article.pl?sid=26/11/25/1720255&from=rss)
-* [2026-11-26, 01:17:00](https://soylentnews.org/article.pl?sid=26/11/25/0528239&from=rss) - [Hundreds Of Optimizely Websites Deliver Potent Malware Cocktail To Unsuspecting Visitors](https://soylentnews.org/article.pl?sid=26/11/25/0528239&from=rss)
 
 ## [Archives](archives/index.md)
 
