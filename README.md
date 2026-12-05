@@ -1,5 +1,7 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-04, 23:11:00](https://soylentnews.org/article.pl?sid=26/12/03/1034206&from=rss) - [AI Agents Enter the ‘Wet Lab’](https://soylentnews.org/article.pl?sid=26/12/03/1034206&from=rss)
+* [2026-12-04, 18:24:00](https://soylentnews.org/article.pl?sid=26/12/03/1029241&from=rss) - [The Mathematics of Growing a Shell](https://soylentnews.org/article.pl?sid=26/12/03/1029241&from=rss)
 * [2026-12-04, 13:37:00](https://soylentnews.org/article.pl?sid=26/12/02/0359202&from=rss) - [What AI Regulation Could Learn From the Most Hazardous Industries in the World](https://soylentnews.org/article.pl?sid=26/12/02/0359202&from=rss)
 * [2026-12-04, 08:55:00](https://soylentnews.org/article.pl?sid=26/12/02/0346236&from=rss) - [procinsh - Looking Inside Linux Like Ghost in the Shell](https://soylentnews.org/article.pl?sid=26/12/02/0346236&from=rss)
 * [2026-12-04, 04:12:00](https://soylentnews.org/article.pl?sid=26/12/02/0343219&from=rss) - [Password Vaults Code Frozen in Time](https://soylentnews.org/article.pl?sid=26/12/02/0343219&from=rss)
@@ -48,8 +50,6 @@
 * [2026-11-26, 01:17:00](https://soylentnews.org/article.pl?sid=26/11/25/0528239&from=rss) - [Hundreds Of Optimizely Websites Deliver Potent Malware Cocktail To Unsuspecting Visitors](https://soylentnews.org/article.pl?sid=26/11/25/0528239&from=rss)
 * [2026-11-25, 20:35:00](https://soylentnews.org/politics/article.pl?sid=26/11/24/1934203&from=rss) - [FCC Declares California Isn't Allowed To Enforce Phone Service Rules](https://soylentnews.org/politics/article.pl?sid=26/11/24/1934203&from=rss)
 * [2026-11-25, 15:51:00](https://soylentnews.org/article.pl?sid=26/11/25/1338250&from=rss) - [This Could Mess With Thanksgiving, Says VMware As It Drops Third Critical Patch Bundle In A Week](https://soylentnews.org/article.pl?sid=26/11/25/1338250&from=rss)
-* [2026-11-25, 11:04:00](https://soylentnews.org/article.pl?sid=26/11/24/1929217&from=rss) - [Fans Petition For Their Content to Stay On Youtube](https://soylentnews.org/article.pl?sid=26/11/24/1929217&from=rss)
-* [2026-11-25, 06:19:00](https://soylentnews.org/article.pl?sid=26/11/24/0350244&from=rss) - [Software Issues Have Even Reached Mercury As BepiColombo Probe Arrives In Uncertain State](https://soylentnews.org/article.pl?sid=26/11/24/0350244&from=rss)
 
 ## [Archives](archives/index.md)
 
