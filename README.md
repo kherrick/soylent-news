@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-06, 03:43:00](https://soylentnews.org/article.pl?sid=26/12/03/1916243&from=rss) - [Oxford University Press Crowns 'Slopaganda' Its 2026 Word Of The Year](https://soylentnews.org/article.pl?sid=26/12/03/1916243&from=rss)
 * [2026-12-05, 22:57:00](https://soylentnews.org/article.pl?sid=26/12/03/1858241&from=rss) - [Resurrecting the European Space Shuttle Programme](https://soylentnews.org/article.pl?sid=26/12/03/1858241&from=rss)
 * [2026-12-05, 18:09:00](https://soylentnews.org/article.pl?sid=26/12/03/181228&from=rss) - [Bad News on Living on Mars - Fatter Mice, With Weaker Bones](https://soylentnews.org/article.pl?sid=26/12/03/181228&from=rss)
 * [2026-12-05, 13:31:00](https://soylentnews.org/article.pl?sid=26/12/03/112217&from=rss) - [Ancient DNA Reveals Where English, German, Scandinavian and Celtic Languages Originated](https://soylentnews.org/article.pl?sid=26/12/03/112217&from=rss)
@@ -49,7 +50,6 @@
 * [2026-11-27, 01:01:00](https://soylentnews.org/article.pl?sid=26/11/25/1157233&from=rss) - [A Truly Independent Web Browser - Ladybird in Alpha](https://soylentnews.org/article.pl?sid=26/11/25/1157233&from=rss)
 * [2026-11-26, 20:15:00](https://soylentnews.org/article.pl?sid=26/11/25/1152238&from=rss) - [Measles Death Toll Rises To 14 As National Case Tally Nears 6,000](https://soylentnews.org/article.pl?sid=26/11/25/1152238&from=rss)
 * [2026-11-26, 15:31:00](https://soylentnews.org/article.pl?sid=26/11/25/0552229&from=rss) - [US Blacklists Megaspeed Hours After Jensen Huang Returns to Nvidia](https://soylentnews.org/article.pl?sid=26/11/25/0552229&from=rss)
-* [2026-11-26, 10:46:00](https://soylentnews.org/article.pl?sid=26/11/25/0547245&from=rss) - [NASA May Get $2 Billion Boost as White House Seeks to Accelerate Artemis](https://soylentnews.org/article.pl?sid=26/11/25/0547245&from=rss)
 
 ## [Archives](archives/index.md)
 
