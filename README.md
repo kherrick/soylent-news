@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-06, 17:54:00](https://soylentnews.org/article.pl?sid=26/12/04/145233&from=rss) - [Chinese Crewed Lunar Landing Before 2030](https://soylentnews.org/article.pl?sid=26/12/04/145233&from=rss)
 * [2026-12-06, 13:12:00](https://soylentnews.org/article.pl?sid=26/12/04/143247&from=rss) - [Ultrasound Reveals Glimpse Into Centuries-Old Language Change](https://soylentnews.org/article.pl?sid=26/12/04/143247&from=rss)
 * [2026-12-06, 08:29:00](https://soylentnews.org/article.pl?sid=26/12/04/142231&from=rss) - [Scientists Enlisted Gamers to Help Uncover Gut Disease Links in Poop Data](https://soylentnews.org/article.pl?sid=26/12/04/142231&from=rss)
 * [2026-12-06, 03:43:00](https://soylentnews.org/article.pl?sid=26/12/03/1916243&from=rss) - [Oxford University Press Crowns 'Slopaganda' Its 2026 Word Of The Year](https://soylentnews.org/article.pl?sid=26/12/03/1916243&from=rss)
@@ -49,7 +50,6 @@
 * [2026-11-27, 15:16:00](https://soylentnews.org/politics/article.pl?sid=26/11/25/1410219&from=rss) - [Robo-Soldier Startup Backed By Eric Trump Misses Payroll, May Collapse](https://soylentnews.org/politics/article.pl?sid=26/11/25/1410219&from=rss)
 * [2026-11-27, 10:32:00](https://soylentnews.org/article.pl?sid=26/11/25/145233&from=rss) - [The Future Of Datacenters Depends On Behind-The-Meter Energy Generation](https://soylentnews.org/article.pl?sid=26/11/25/145233&from=rss)
 * [2026-11-27, 05:50:00](https://soylentnews.org/article.pl?sid=26/11/24/1931254&from=rss) - [Airbus May Be Leaving Microsoft Office, But For Its 36,000 Defense Staff, Office Isn't Leaving Them](https://soylentnews.org/article.pl?sid=26/11/24/1931254&from=rss)
-* [2026-11-27, 01:01:00](https://soylentnews.org/article.pl?sid=26/11/25/1157233&from=rss) - [A Truly Independent Web Browser - Ladybird in Alpha](https://soylentnews.org/article.pl?sid=26/11/25/1157233&from=rss)
 
 ## [Archives](archives/index.md)
 
