@@ -1,11 +1,13 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-08, 22:02:00](https://soylentnews.org/article.pl?sid=26/12/08/013220&from=rss) - [US at jurisdictional war with Europe over ASML sales on China](https://soylentnews.org/article.pl?sid=26/12/08/013220&from=rss)
+* [2026-12-08, 17:28:00](https://soylentnews.org/article.pl?sid=26/12/08/011209&from=rss) - [ARTEX May Be Dangerous, But It's Also Dumb Enough To Hack Itself](https://soylentnews.org/article.pl?sid=26/12/08/011209&from=rss)
 * [2026-12-08, 12:40:00](https://soylentnews.org/article.pl?sid=26/12/08/0051245&from=rss) - [Deepfake Faces Appear “Hyperreal.” These Brain Scans May Explain Why](https://soylentnews.org/article.pl?sid=26/12/08/0051245&from=rss)
 * [2026-12-08, 07:59:00](https://soylentnews.org/article.pl?sid=26/12/08/0049250&from=rss) - [First images from the Nancy Grace Roman Telescope](https://soylentnews.org/article.pl?sid=26/12/08/0049250&from=rss)
 * [2026-12-08, 03:09:00](https://soylentnews.org/article.pl?sid=26/12/07/0053213&from=rss) - [US Official: China Tested A New Kind Of Space Weapon Nobody Else Has](https://soylentnews.org/article.pl?sid=26/12/07/0053213&from=rss)
 * [2026-12-07, 22:32:00](https://soylentnews.org/article.pl?sid=26/12/06/0213254&from=rss) - [Smiling Can Make You Happier — Unless Someone Forces You to Do It](https://soylentnews.org/article.pl?sid=26/12/06/0213254&from=rss)
 * [2026-12-07, 17:48:00](https://soylentnews.org/article.pl?sid=26/12/06/0211211&from=rss) - [Sans AI - A Machine Resistant Font](https://soylentnews.org/article.pl?sid=26/12/06/0211211&from=rss)
-* [2026-12-07, 13:02:00](https://soylentnews.org/politics/article.pl?sid=26/12/05/2147258&from=rss) - [After Brain Surgery, Man Sees Cat's Eyes in Human Faces](https://soylentnews.org/politics/article.pl?sid=26/12/05/2147258&from=rss)
+* [2026-12-07, 13:02:00](https://soylentnews.org/article.pl?sid=26/12/05/2147258&from=rss) - [After Brain Surgery, Man Sees Cat's Eyes in Human Faces](https://soylentnews.org/article.pl?sid=26/12/05/2147258&from=rss)
 * [2026-12-07, 08:11:00](https://soylentnews.org/article.pl?sid=26/12/05/2143203&from=rss) - [Attackers Batter Open Source Medical Record System A Day After Bugs Disclosed](https://soylentnews.org/article.pl?sid=26/12/05/2143203&from=rss)
 * [2026-12-07, 03:32:00](https://soylentnews.org/article.pl?sid=26/12/05/2132258&from=rss) - [Flock Cuts 28% Of Its Workforce As Surveillance Backlash Grows](https://soylentnews.org/article.pl?sid=26/12/05/2132258&from=rss)
 * [2026-12-06, 22:43:00](https://soylentnews.org/article.pl?sid=26/12/04/1413222&from=rss) - [South Korean Think Tank Plots How To Preserve Memory Dominance As Chinese Tech Catches Up](https://soylentnews.org/article.pl?sid=26/12/04/1413222&from=rss)
@@ -48,8 +50,6 @@
 * [2026-11-29, 19:30:00](https://soylentnews.org/article.pl?sid=26/11/27/1512211&from=rss) - [Amazon Discovers Falcon 9 And Ariane 6 Can Deliver When Nobody Else Can](https://soylentnews.org/article.pl?sid=26/11/27/1512211&from=rss)
 * [2026-11-29, 14:46:00](https://soylentnews.org/politics/article.pl?sid=26/11/27/159219&from=rss) - [Intel Faced A Choice: Give Trump 10% Or Face The Consequences](https://soylentnews.org/politics/article.pl?sid=26/11/27/159219&from=rss)
 * [2026-11-29, 10:02:00](https://soylentnews.org/article.pl?sid=26/11/27/151255&from=rss) - [Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients](https://soylentnews.org/article.pl?sid=26/11/27/151255&from=rss)
-* [2026-11-29, 05:18:00](https://soylentnews.org/article.pl?sid=26/11/27/150210&from=rss) - [Wyoming Uranium Operation Shuts Down After Cyberattack](https://soylentnews.org/article.pl?sid=26/11/27/150210&from=rss)
-* [2026-11-29, 00:37:00](https://soylentnews.org/article.pl?sid=26/11/27/1458208&from=rss) - [Half Of NASA's Aging Mars Fleet Knocked Offline By Technical Issues](https://soylentnews.org/article.pl?sid=26/11/27/1458208&from=rss)
 
 ## [Archives](archives/index.md)
 
