@@ -1,5 +1,8 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-07, 22:32:00](https://soylentnews.org/article.pl?sid=26/12/06/0213254&from=rss) - [Smiling Can Make You Happier — Unless Someone Forces You to Do It](https://soylentnews.org/article.pl?sid=26/12/06/0213254&from=rss)
+* [2026-12-07, 17:48:00](https://soylentnews.org/article.pl?sid=26/12/06/0211211&from=rss) - [Sans AI - A Machine Resistant Font](https://soylentnews.org/article.pl?sid=26/12/06/0211211&from=rss)
+* [2026-12-07, 13:02:00](https://soylentnews.org/politics/article.pl?sid=26/12/05/2147258&from=rss) - [After Brain Surgery, Man Sees Cat's Eyes in Human Faces](https://soylentnews.org/politics/article.pl?sid=26/12/05/2147258&from=rss)
 * [2026-12-07, 08:11:00](https://soylentnews.org/article.pl?sid=26/12/05/2143203&from=rss) - [Attackers Batter Open Source Medical Record System A Day After Bugs Disclosed](https://soylentnews.org/article.pl?sid=26/12/05/2143203&from=rss)
 * [2026-12-07, 03:32:00](https://soylentnews.org/article.pl?sid=26/12/05/2132258&from=rss) - [Flock Cuts 28% Of Its Workforce As Surveillance Backlash Grows](https://soylentnews.org/article.pl?sid=26/12/05/2132258&from=rss)
 * [2026-12-06, 22:43:00](https://soylentnews.org/article.pl?sid=26/12/04/1413222&from=rss) - [South Korean Think Tank Plots How To Preserve Memory Dominance As Chinese Tech Catches Up](https://soylentnews.org/article.pl?sid=26/12/04/1413222&from=rss)
@@ -47,9 +50,6 @@
 * [2026-11-28, 19:49:00](https://soylentnews.org/article.pl?sid=26/11/26/1851219&from=rss) - [SpaceX Gets FCC Approval To Deploy 1 Million Satellites For Its AI Orbital Data Center](https://soylentnews.org/article.pl?sid=26/11/26/1851219&from=rss)
 * [2026-11-28, 15:06:00](https://soylentnews.org/article.pl?sid=26/11/26/1847227&from=rss) - [China's Memory Giants Have A Record Year As Huawei Ships HBM Without A Named Source](https://soylentnews.org/article.pl?sid=26/11/26/1847227&from=rss)
 * [2026-11-28, 10:17:00](https://soylentnews.org/article.pl?sid=26/11/26/1845228&from=rss) - [Bluetooth Brakes Are Broken](https://soylentnews.org/article.pl?sid=26/11/26/1845228&from=rss)
-* [2026-11-28, 05:32:00](https://soylentnews.org/article.pl?sid=26/11/26/1838213&from=rss) - [FCC Proposes 'Tit-For-Tat' Restrictions On Foreign Satellite Operators](https://soylentnews.org/article.pl?sid=26/11/26/1838213&from=rss)
-* [2026-11-28, 00:47:00](https://soylentnews.org/article.pl?sid=26/11/26/1833218&from=rss) - [AI Comes Up With Bizarre Physics Experiments. But They Work.](https://soylentnews.org/article.pl?sid=26/11/26/1833218&from=rss)
-* [2026-11-27, 20:03:00](https://soylentnews.org/article.pl?sid=26/11/25/1412224&from=rss) - [Microsoft Declares ‘Code Red’ After Disruptive Global Outage](https://soylentnews.org/article.pl?sid=26/11/25/1412224&from=rss)
 
 ## [Archives](archives/index.md)
 
