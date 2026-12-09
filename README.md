@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-09, 21:55:00](https://soylentnews.org/article.pl?sid=26/12/08/1547219&from=rss) - [CISA Warns Of 'Numerous' AI Attacks On US Government, Critical Infrastructure Systems](https://soylentnews.org/article.pl?sid=26/12/08/1547219&from=rss)
 * [2026-12-09, 17:10:00](https://soylentnews.org/article.pl?sid=26/12/08/1542205&from=rss) - [GTA6 Release (Might) Lower Crime Rate](https://soylentnews.org/article.pl?sid=26/12/08/1542205&from=rss)
 * [2026-12-09, 14:38:00](https://soylentnews.org/article.pl?sid=26/12/08/1540204&from=rss) - [In-Flight Entertainment Chickens Out Halfway to Doha](https://soylentnews.org/article.pl?sid=26/12/08/1540204&from=rss)
 * [2026-12-09, 12:23:00](https://soylentnews.org/article.pl?sid=26/12/08/1535202&from=rss) - [Are Counter-Strike Players Better at Decision-Making? Faster Brain Processing Seen in Expert Gamers](https://soylentnews.org/article.pl?sid=26/12/08/1535202&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-01, 00:07:00](https://soylentnews.org/article.pl?sid=26/11/29/021226&from=rss) - [UK Government Rejects National Consultation on AI Datacenters](https://soylentnews.org/article.pl?sid=26/11/29/021226&from=rss)
 * [2026-11-30, 19:18:00](https://soylentnews.org/article.pl?sid=26/11/29/0153201&from=rss) - [We Shot a Ship Into an Asteroid to See If It Would Move. See the First Images of the Impact](https://soylentnews.org/article.pl?sid=26/11/29/0153201&from=rss)
 * [2026-11-30, 14:32:00](https://soylentnews.org/article.pl?sid=26/11/29/0142256&from=rss) - [AI Breaks Encryption?](https://soylentnews.org/article.pl?sid=26/11/29/0142256&from=rss)
-* [2026-11-30, 09:49:00](https://soylentnews.org/article.pl?sid=26/11/29/0140228&from=rss) - [New York State Bans AI Chatbot Toys for Kids](https://soylentnews.org/article.pl?sid=26/11/29/0140228&from=rss)
 
 ## [Archives](archives/index.md)
 
