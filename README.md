@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-09, 07:39:00](https://soylentnews.org/article.pl?sid=26/12/08/1532249&from=rss) - [On the Persistence of Lachrymatory Lupines in Cryptography](https://soylentnews.org/article.pl?sid=26/12/08/1532249&from=rss)
 * [2026-12-09, 02:54:00](https://soylentnews.org/article.pl?sid=26/12/08/016234&from=rss) - [Physicists Knock at the Door of the Zeptoverse](https://soylentnews.org/article.pl?sid=26/12/08/016234&from=rss)
 * [2026-12-08, 22:02:00](https://soylentnews.org/article.pl?sid=26/12/08/013220&from=rss) - [US at jurisdictional war with Europe over ASML sales on China](https://soylentnews.org/article.pl?sid=26/12/08/013220&from=rss)
 * [2026-12-08, 17:28:00](https://soylentnews.org/article.pl?sid=26/12/08/011209&from=rss) - [ARTEX May Be Dangerous, But It's Also Dumb Enough To Hack Itself](https://soylentnews.org/article.pl?sid=26/12/08/011209&from=rss)
@@ -49,7 +50,6 @@
 * [2026-11-30, 05:05:00](https://soylentnews.org/article.pl?sid=26/11/29/0137220&from=rss) - [What's Going on With the Riemann Hypothesis?](https://soylentnews.org/article.pl?sid=26/11/29/0137220&from=rss)
 * [2026-11-30, 00:16:00](https://soylentnews.org/article.pl?sid=26/11/29/0127223&from=rss) - [AMD Grabs Over 40% of New TOP500 List for Supercomputers, Up 14% Since Last Year](https://soylentnews.org/article.pl?sid=26/11/29/0127223&from=rss)
 * [2026-11-29, 19:30:00](https://soylentnews.org/article.pl?sid=26/11/27/1512211&from=rss) - [Amazon Discovers Falcon 9 And Ariane 6 Can Deliver When Nobody Else Can](https://soylentnews.org/article.pl?sid=26/11/27/1512211&from=rss)
-* [2026-11-29, 14:46:00](https://soylentnews.org/politics/article.pl?sid=26/11/27/159219&from=rss) - [Intel Faced A Choice: Give Trump 10% Or Face The Consequences](https://soylentnews.org/politics/article.pl?sid=26/11/27/159219&from=rss)
 
 ## [Archives](archives/index.md)
 
