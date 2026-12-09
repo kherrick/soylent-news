@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-09, 14:38:00](https://soylentnews.org/article.pl?sid=26/12/08/1540204&from=rss) - [In-Flight Entertainment Chickens Out Halfway to Doha](https://soylentnews.org/article.pl?sid=26/12/08/1540204&from=rss)
 * [2026-12-09, 12:23:00](https://soylentnews.org/article.pl?sid=26/12/08/1535202&from=rss) - [Are Counter-Strike Players Better at Decision-Making? Faster Brain Processing Seen in Expert Gamers](https://soylentnews.org/article.pl?sid=26/12/08/1535202&from=rss)
 * [2026-12-09, 07:39:00](https://soylentnews.org/article.pl?sid=26/12/08/1532249&from=rss) - [On the Persistence of Lachrymatory Lupines in Cryptography](https://soylentnews.org/article.pl?sid=26/12/08/1532249&from=rss)
 * [2026-12-09, 02:54:00](https://soylentnews.org/article.pl?sid=26/12/08/016234&from=rss) - [Physicists Knock at the Door of the Zeptoverse](https://soylentnews.org/article.pl?sid=26/12/08/016234&from=rss)
@@ -49,7 +50,6 @@
 * [2026-11-30, 14:32:00](https://soylentnews.org/article.pl?sid=26/11/29/0142256&from=rss) - [AI Breaks Encryption?](https://soylentnews.org/article.pl?sid=26/11/29/0142256&from=rss)
 * [2026-11-30, 09:49:00](https://soylentnews.org/article.pl?sid=26/11/29/0140228&from=rss) - [New York State Bans AI Chatbot Toys for Kids](https://soylentnews.org/article.pl?sid=26/11/29/0140228&from=rss)
 * [2026-11-30, 05:05:00](https://soylentnews.org/article.pl?sid=26/11/29/0137220&from=rss) - [What's Going on With the Riemann Hypothesis?](https://soylentnews.org/article.pl?sid=26/11/29/0137220&from=rss)
-* [2026-11-30, 00:16:00](https://soylentnews.org/article.pl?sid=26/11/29/0127223&from=rss) - [AMD Grabs Over 40% of New TOP500 List for Supercomputers, Up 14% Since Last Year](https://soylentnews.org/article.pl?sid=26/11/29/0127223&from=rss)
 
 ## [Archives](archives/index.md)
 
