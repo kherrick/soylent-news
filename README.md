@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-10, 21:41:00](https://soylentnews.org/article.pl?sid=26/12/08/2353207&from=rss) - [AI Won't Kill Open Source. It'll Just Work The Maintainers Into The Ground](https://soylentnews.org/article.pl?sid=26/12/08/2353207&from=rss)
 * [2026-12-10, 16:57:00](https://soylentnews.org/article.pl?sid=26/12/08/2348205&from=rss) - [Inside the Intel 8087 Chip: Logarithm Algorithms](https://soylentnews.org/article.pl?sid=26/12/08/2348205&from=rss)
 * [2026-12-10, 12:10:00](https://soylentnews.org/article.pl?sid=26/12/08/2346210&from=rss) - [Starlink Raises The Safety Bar, Sending 1,000 Satellites Back To Earth](https://soylentnews.org/article.pl?sid=26/12/08/2346210&from=rss)
 * [2026-12-10, 07:26:00](https://soylentnews.org/article.pl?sid=26/12/08/2343209&from=rss) - [New Research Reveals Iron Age King Was Female](https://soylentnews.org/article.pl?sid=26/12/08/2343209&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-01, 19:09:00](https://soylentnews.org/article.pl?sid=26/12/01/0121253&from=rss) - [\"Trump Was In Bed With Jensen\": Critics Balk At Huang's Wish To Return To Nvidia](https://soylentnews.org/article.pl?sid=26/12/01/0121253&from=rss)
 * [2026-12-01, 14:23:00](https://soylentnews.org/article.pl?sid=26/11/30/1255237&from=rss) - [The World's Fastest Computers Have a Problem: Keeping the Work Running](https://soylentnews.org/article.pl?sid=26/11/30/1255237&from=rss)
 * [2026-12-01, 09:35:00](https://soylentnews.org/article.pl?sid=26/11/30/1247223&from=rss) - [Bill For Birmingham's Oracle (UK) Debacle Reaches £128M](https://soylentnews.org/article.pl?sid=26/11/30/1247223&from=rss)
-* [2026-12-01, 09:20:00](https://soylentnews.org/article.pl?sid=26/12/01/0137236&from=rss) - [Nvidia Pressured To Release Trump Transcript Before Congress Grills Jensen Huang](https://soylentnews.org/article.pl?sid=26/12/01/0137236&from=rss)
 
 ## [Archives](archives/index.md)
 
