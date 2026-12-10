@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-10, 07:26:00](https://soylentnews.org/article.pl?sid=26/12/08/2343209&from=rss) - [New Research Reveals Iron Age King Was Female](https://soylentnews.org/article.pl?sid=26/12/08/2343209&from=rss)
 * [2026-12-10, 02:39:00](https://soylentnews.org/article.pl?sid=26/12/08/2340243&from=rss) - [After the Lead Detonation in Iowa](https://soylentnews.org/article.pl?sid=26/12/08/2340243&from=rss)
 * [2026-12-09, 21:55:00](https://soylentnews.org/article.pl?sid=26/12/08/1547219&from=rss) - [CISA Warns Of 'Numerous' AI Attacks On US Government, Critical Infrastructure Systems](https://soylentnews.org/article.pl?sid=26/12/08/1547219&from=rss)
 * [2026-12-09, 17:10:00](https://soylentnews.org/article.pl?sid=26/12/08/1542205&from=rss) - [GTA6 Release (Might) Lower Crime Rate](https://soylentnews.org/article.pl?sid=26/12/08/1542205&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-01, 09:20:00](https://soylentnews.org/article.pl?sid=26/12/01/0137236&from=rss) - [Nvidia Pressured To Release Trump Transcript Before Congress Grills Jensen Huang](https://soylentnews.org/article.pl?sid=26/12/01/0137236&from=rss)
 * [2026-12-01, 04:50:00](https://soylentnews.org/article.pl?sid=26/11/30/1241233&from=rss) - [Restricted NVIDIA Chips Were Installed At A Chinese Data Center Linked To Alice Huang](https://soylentnews.org/article.pl?sid=26/11/30/1241233&from=rss)
 * [2026-12-01, 00:07:00](https://soylentnews.org/article.pl?sid=26/11/29/021226&from=rss) - [UK Government Rejects National Consultation on AI Datacenters](https://soylentnews.org/article.pl?sid=26/11/29/021226&from=rss)
-* [2026-11-30, 19:18:00](https://soylentnews.org/article.pl?sid=26/11/29/0153201&from=rss) - [We Shot a Ship Into an Asteroid to See If It Would Move. See the First Images of the Impact](https://soylentnews.org/article.pl?sid=26/11/29/0153201&from=rss)
 
 ## [Archives](archives/index.md)
 
