@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-11, 11:56:00](https://soylentnews.org/article.pl?sid=26/12/11/0426255&from=rss) - [Kodak Revives Microfilm for Long-Term Records Preservation](https://soylentnews.org/article.pl?sid=26/12/11/0426255&from=rss)
 * [2026-12-11, 07:14:00](https://soylentnews.org/article.pl?sid=26/12/11/0425245&from=rss) - [Amodei is TIME's magazine Person of the Year 2026](https://soylentnews.org/article.pl?sid=26/12/11/0425245&from=rss)
 * [2026-12-11, 02:23:00](https://soylentnews.org/article.pl?sid=26/12/11/0423254&from=rss) - [Ohio Factory Making GM's EV Batteries Whirs Back To Life After Cyberattack](https://soylentnews.org/article.pl?sid=26/12/11/0423254&from=rss)
 * [2026-12-10, 21:41:00](https://soylentnews.org/article.pl?sid=26/12/08/2353207&from=rss) - [AI Won't Kill Open Source. It'll Just Work The Maintainers Into The Ground](https://soylentnews.org/article.pl?sid=26/12/08/2353207&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-02, 09:24:00](https://soylentnews.org/article.pl?sid=26/12/01/0145212&from=rss) - [When Should We Listen for Alien Signals? Scientists Turn to Game Theory](https://soylentnews.org/article.pl?sid=26/12/01/0145212&from=rss)
 * [2026-12-02, 04:35:00](https://soylentnews.org/article.pl?sid=26/12/01/0129218&from=rss) - [Signal Slams Door On Prying AI Agents To Protect Privacy](https://soylentnews.org/article.pl?sid=26/12/01/0129218&from=rss)
 * [2026-12-01, 23:54:00](https://soylentnews.org/article.pl?sid=26/12/01/0124242&from=rss) - [Why Do Blind People and Musicians Hear Pitch Better?](https://soylentnews.org/article.pl?sid=26/12/01/0124242&from=rss)
-* [2026-12-01, 19:09:00](https://soylentnews.org/article.pl?sid=26/12/01/0121253&from=rss) - [\"Trump Was In Bed With Jensen\": Critics Balk At Huang's Wish To Return To Nvidia](https://soylentnews.org/article.pl?sid=26/12/01/0121253&from=rss)
 
 ## [Archives](archives/index.md)
 
