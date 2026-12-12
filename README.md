@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-12, 01:13:00](https://soylentnews.org/article.pl?sid=26/12/12/0256206&from=rss) - [NASA's Mars Odyssey Orbiter Runs Out Of Fuel After 25 Years](https://soylentnews.org/article.pl?sid=26/12/12/0256206&from=rss)
 * [2026-12-11, 21:23:00](https://soylentnews.org/article.pl?sid=26/12/11/0437247&from=rss) - [Is Internet encryption broken?](https://soylentnews.org/article.pl?sid=26/12/11/0437247&from=rss)
 * [2026-12-11, 16:47:00](https://soylentnews.org/article.pl?sid=26/12/11/0430224&from=rss) - [Here's What We Know About China's Recent Test Of A Space Weapon](https://soylentnews.org/article.pl?sid=26/12/11/0430224&from=rss)
 * [2026-12-11, 11:56:00](https://soylentnews.org/article.pl?sid=26/12/11/0426255&from=rss) - [Kodak Revives Microfilm for Long-Term Records Preservation](https://soylentnews.org/article.pl?sid=26/12/11/0426255&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-02, 23:56:00](https://soylentnews.org/article.pl?sid=26/12/02/026257&from=rss) - [Researchers Thread the World's First Touchscreen Into a Garment](https://soylentnews.org/article.pl?sid=26/12/02/026257&from=rss)
 * [2026-12-02, 18:50:00](https://soylentnews.org/article.pl?sid=26/12/01/0143224&from=rss) - [Homo Erectus Lived In The Rainforest Alongside Denisovans](https://soylentnews.org/article.pl?sid=26/12/01/0143224&from=rss)
 * [2026-12-02, 14:08:00](https://soylentnews.org/article.pl?sid=26/12/01/0138249&from=rss) - [Music Can Enhance the Flavor of Your Food](https://soylentnews.org/article.pl?sid=26/12/01/0138249&from=rss)
-* [2026-12-02, 09:24:00](https://soylentnews.org/article.pl?sid=26/12/01/0145212&from=rss) - [When Should We Listen for Alien Signals? Scientists Turn to Game Theory](https://soylentnews.org/article.pl?sid=26/12/01/0145212&from=rss)
 
 ## [Archives](archives/index.md)
 

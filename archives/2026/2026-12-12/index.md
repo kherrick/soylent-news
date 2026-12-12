@@ -1,0 +1,7 @@
+# [Soylent News](../../../README.md)
+
+## [Archives](../../index.md) for [2026](../index.md)
+
+### [Archives](../../index.md) for [2026-12-12](index.md)
+
+* [2026-12-12, 01:13:00](https://soylentnews.org/article.pl?sid=26/12/12/0256206&from=rss) - [NASA's Mars Odyssey Orbiter Runs Out Of Fuel After 25 Years](https://soylentnews.org/article.pl?sid=26/12/12/0256206&from=rss)
