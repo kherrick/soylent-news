@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-13, 06:45:00](https://soylentnews.org/article.pl?sid=26/12/12/2053220&from=rss) - [European Digital Sovereignty Push Boosts LibreOffice](https://soylentnews.org/article.pl?sid=26/12/12/2053220&from=rss)
 * [2026-12-13, 02:01:00](https://soylentnews.org/article.pl?sid=26/12/12/2050248&from=rss) - [Eric Schmidt Bought A Nearly Bankrupt Rocket Company—Now It Has A $7 Billion Backlog](https://soylentnews.org/article.pl?sid=26/12/12/2050248&from=rss)
 * [2026-12-12, 21:14:00](https://soylentnews.org/article.pl?sid=26/12/12/0325207&from=rss) - [The US Needs Rare Earth Minerals. This Startup Has A Cleaner Way To Get Them.](https://soylentnews.org/article.pl?sid=26/12/12/0325207&from=rss)
 * [2026-12-12, 16:29:00](https://soylentnews.org/politics/article.pl?sid=26/12/12/0320259&from=rss) - [US Government Loosens Block On Wind Power Approvals](https://soylentnews.org/politics/article.pl?sid=26/12/12/0320259&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-04, 04:12:00](https://soylentnews.org/article.pl?sid=26/12/02/0343219&from=rss) - [Password Vaults Code Frozen in Time](https://soylentnews.org/article.pl?sid=26/12/02/0343219&from=rss)
 * [2026-12-03, 23:30:00](https://soylentnews.org/article.pl?sid=26/12/02/0341245&from=rss) - [Phew! AI Hasn't Broken Encryption and Thrown the World Into Chaos](https://soylentnews.org/article.pl?sid=26/12/02/0341245&from=rss)
 * [2026-12-03, 18:44:00](https://soylentnews.org/article.pl?sid=26/12/02/0336230&from=rss) - [Reading Unreadable Tapes](https://soylentnews.org/article.pl?sid=26/12/02/0336230&from=rss)
-* [2026-12-03, 13:56:00](https://soylentnews.org/article.pl?sid=26/12/02/0217227&from=rss) - [Reuters: Hackers Breach US Air Force's Cloud Computing Platform](https://soylentnews.org/article.pl?sid=26/12/02/0217227&from=rss)
 
 ## [Archives](archives/index.md)
 
