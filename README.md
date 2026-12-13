@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-13, 16:13:00](https://soylentnews.org/article.pl?sid=26/12/13/0148251&from=rss) - [Ayar And MediaTek Say TSMC Is All Ready To Start Cranking Out Next-Gen Optical Engines](https://soylentnews.org/article.pl?sid=26/12/13/0148251&from=rss)
 * [2026-12-13, 11:32:00](https://soylentnews.org/article.pl?sid=26/12/13/0143211&from=rss) - [Growing Moon and Mars Food](https://soylentnews.org/article.pl?sid=26/12/13/0143211&from=rss)
 * [2026-12-13, 06:45:00](https://soylentnews.org/article.pl?sid=26/12/12/2053220&from=rss) - [European Digital Sovereignty Push Boosts LibreOffice](https://soylentnews.org/article.pl?sid=26/12/12/2053220&from=rss)
 * [2026-12-13, 02:01:00](https://soylentnews.org/article.pl?sid=26/12/12/2050248&from=rss) - [Eric Schmidt Bought A Nearly Bankrupt Rocket Company—Now It Has A $7 Billion Backlog](https://soylentnews.org/article.pl?sid=26/12/12/2050248&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-04, 13:37:00](https://soylentnews.org/article.pl?sid=26/12/02/0359202&from=rss) - [What AI Regulation Could Learn From the Most Hazardous Industries in the World](https://soylentnews.org/article.pl?sid=26/12/02/0359202&from=rss)
 * [2026-12-04, 08:55:00](https://soylentnews.org/article.pl?sid=26/12/02/0346236&from=rss) - [procinsh - Looking Inside Linux Like Ghost in the Shell](https://soylentnews.org/article.pl?sid=26/12/02/0346236&from=rss)
 * [2026-12-04, 04:12:00](https://soylentnews.org/article.pl?sid=26/12/02/0343219&from=rss) - [Password Vaults Code Frozen in Time](https://soylentnews.org/article.pl?sid=26/12/02/0343219&from=rss)
-* [2026-12-03, 23:30:00](https://soylentnews.org/article.pl?sid=26/12/02/0341245&from=rss) - [Phew! AI Hasn't Broken Encryption and Thrown the World Into Chaos](https://soylentnews.org/article.pl?sid=26/12/02/0341245&from=rss)
 
 ## [Archives](archives/index.md)
 
