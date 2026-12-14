@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-14, 11:13:00](https://soylentnews.org/article.pl?sid=26/12/13/1514253&from=rss) - [Airbus's AI Plan B](https://soylentnews.org/article.pl?sid=26/12/13/1514253&from=rss)
 * [2026-12-14, 06:30:00](https://soylentnews.org/article.pl?sid=26/12/13/1511257&from=rss) - [Voyager 1 Resumes Talking To Engineers After A Computer Reset](https://soylentnews.org/article.pl?sid=26/12/13/1511257&from=rss)
 * [2026-12-14, 01:52:00](https://soylentnews.org/article.pl?sid=26/12/14/022259&from=rss) - [Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died](https://soylentnews.org/article.pl?sid=26/12/14/022259&from=rss)
 * [2026-12-13, 21:09:00](https://soylentnews.org/article.pl?sid=26/12/13/0152231&from=rss) - [Thieves Steal Thousands Of Payment Cards And Their CVVs In Agentic Attack On Payment Platforms](https://soylentnews.org/article.pl?sid=26/12/13/0152231&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-05, 08:46:00](https://soylentnews.org/article.pl?sid=26/12/03/115245&from=rss) - [Nvidia Signs On To Elon Musk’s Space Datacenter Pipe Dream](https://soylentnews.org/article.pl?sid=26/12/03/115245&from=rss)
 * [2026-12-05, 03:55:00](https://soylentnews.org/article.pl?sid=26/12/03/1042251&from=rss) - [Gaia Goldmine: Dormant Blackholes](https://soylentnews.org/article.pl?sid=26/12/03/1042251&from=rss)
 * [2026-12-04, 23:11:00](https://soylentnews.org/article.pl?sid=26/12/03/1034206&from=rss) - [AI Agents Enter the ‘Wet Lab’](https://soylentnews.org/article.pl?sid=26/12/03/1034206&from=rss)
-* [2026-12-04, 18:24:00](https://soylentnews.org/article.pl?sid=26/12/03/1029241&from=rss) - [The Mathematics of Growing a Shell](https://soylentnews.org/article.pl?sid=26/12/03/1029241&from=rss)
 
 ## [Archives](archives/index.md)
 
