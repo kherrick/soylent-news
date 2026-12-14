@@ -1,0 +1,7 @@
+# [Soylent News](../../../README.md)
+
+## [Archives](../../index.md) for [2026](../index.md)
+
+### [Archives](../../index.md) for [2026-12-14](index.md)
+
+* [2026-12-14, 01:45:00](https://soylentnews.org/article.pl?sid=26/12/13/0153245&from=rss) - [Airbus Flies Autonomous Helicopter It Thinks Could Become A Mothership For Drones](https://soylentnews.org/article.pl?sid=26/12/13/0153245&from=rss)
