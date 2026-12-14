@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-14, 20:43:00](https://soylentnews.org/article.pl?sid=26/12/13/1519216&from=rss) - [Proton Launches Lumo Code, An Open-Source Coding Agent](https://soylentnews.org/article.pl?sid=26/12/13/1519216&from=rss)
 * [2026-12-14, 15:58:00](https://soylentnews.org/article.pl?sid=26/12/13/1516250&from=rss) - [Here's How Much Of A Headache Second-Life EV Batteries Have Become](https://soylentnews.org/article.pl?sid=26/12/13/1516250&from=rss)
 * [2026-12-14, 11:13:00](https://soylentnews.org/article.pl?sid=26/12/13/1514253&from=rss) - [Airbus's AI Plan B](https://soylentnews.org/article.pl?sid=26/12/13/1514253&from=rss)
 * [2026-12-14, 06:30:00](https://soylentnews.org/article.pl?sid=26/12/13/1511257&from=rss) - [Voyager 1 Resumes Talking To Engineers After A Computer Reset](https://soylentnews.org/article.pl?sid=26/12/13/1511257&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-05, 18:09:00](https://soylentnews.org/article.pl?sid=26/12/03/181228&from=rss) - [Bad News on Living on Mars - Fatter Mice, With Weaker Bones](https://soylentnews.org/article.pl?sid=26/12/03/181228&from=rss)
 * [2026-12-05, 13:31:00](https://soylentnews.org/article.pl?sid=26/12/03/112217&from=rss) - [Ancient DNA Reveals Where English, German, Scandinavian and Celtic Languages Originated](https://soylentnews.org/article.pl?sid=26/12/03/112217&from=rss)
 * [2026-12-05, 08:46:00](https://soylentnews.org/article.pl?sid=26/12/03/115245&from=rss) - [Nvidia Signs On To Elon Musk’s Space Datacenter Pipe Dream](https://soylentnews.org/article.pl?sid=26/12/03/115245&from=rss)
-* [2026-12-05, 03:55:00](https://soylentnews.org/article.pl?sid=26/12/03/1042251&from=rss) - [Gaia Goldmine: Dormant Blackholes](https://soylentnews.org/article.pl?sid=26/12/03/1042251&from=rss)
 
 ## [Archives](archives/index.md)
 
