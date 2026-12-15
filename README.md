@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-15, 11:02:00](https://soylentnews.org/article.pl?sid=26/12/14/1021259&from=rss) - [GTA VI Emulation and the Case of 8,294,400 Black Pixels](https://soylentnews.org/article.pl?sid=26/12/14/1021259&from=rss)
 * [2026-12-15, 06:16:00](https://soylentnews.org/article.pl?sid=26/12/14/026240&from=rss) - [Rotor Sailing Large Cargo Ships](https://soylentnews.org/article.pl?sid=26/12/14/026240&from=rss)
 * [2026-12-15, 01:25:00](https://soylentnews.org/article.pl?sid=26/12/13/0153245&from=rss) - [Airbus Flies Autonomous Helicopter It Thinks Could Become A Mothership For Drones](https://soylentnews.org/article.pl?sid=26/12/13/0153245&from=rss)
 * [2026-12-14, 20:43:00](https://soylentnews.org/article.pl?sid=26/12/13/1519216&from=rss) - [Proton Launches Lumo Code, An Open-Source Coding Agent](https://soylentnews.org/article.pl?sid=26/12/13/1519216&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-06, 08:29:00](https://soylentnews.org/article.pl?sid=26/12/04/142231&from=rss) - [Scientists Enlisted Gamers to Help Uncover Gut Disease Links in Poop Data](https://soylentnews.org/article.pl?sid=26/12/04/142231&from=rss)
 * [2026-12-06, 03:43:00](https://soylentnews.org/article.pl?sid=26/12/03/1916243&from=rss) - [Oxford University Press Crowns 'Slopaganda' Its 2026 Word Of The Year](https://soylentnews.org/article.pl?sid=26/12/03/1916243&from=rss)
 * [2026-12-05, 22:57:00](https://soylentnews.org/article.pl?sid=26/12/03/1858241&from=rss) - [Resurrecting the European Space Shuttle Programme](https://soylentnews.org/article.pl?sid=26/12/03/1858241&from=rss)
-* [2026-12-05, 18:09:00](https://soylentnews.org/article.pl?sid=26/12/03/181228&from=rss) - [Bad News on Living on Mars - Fatter Mice, With Weaker Bones](https://soylentnews.org/article.pl?sid=26/12/03/181228&from=rss)
 
 ## [Archives](archives/index.md)
 
