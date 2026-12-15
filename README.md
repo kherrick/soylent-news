@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-15, 20:28:00](https://soylentnews.org/article.pl?sid=26/12/14/1031203&from=rss) - [UK Plans New Powers To Keep Suspected Hackers On A Tight Leash](https://soylentnews.org/article.pl?sid=26/12/14/1031203&from=rss)
 * [2026-12-15, 15:44:00](https://soylentnews.org/article.pl?sid=26/12/14/1027208&from=rss) - [Agents Used 24X More Tokens Than Us In 2026 – And 9 Other ‘State Of AI’ Findings](https://soylentnews.org/article.pl?sid=26/12/14/1027208&from=rss)
 * [2026-12-15, 11:02:00](https://soylentnews.org/article.pl?sid=26/12/14/1021259&from=rss) - [GTA VI Emulation and the Case of 8,294,400 Black Pixels](https://soylentnews.org/article.pl?sid=26/12/14/1021259&from=rss)
 * [2026-12-15, 06:16:00](https://soylentnews.org/article.pl?sid=26/12/14/026240&from=rss) - [Rotor Sailing Large Cargo Ships](https://soylentnews.org/article.pl?sid=26/12/14/026240&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-06, 17:54:00](https://soylentnews.org/article.pl?sid=26/12/04/145233&from=rss) - [Chinese Crewed Lunar Landing Before 2030](https://soylentnews.org/article.pl?sid=26/12/04/145233&from=rss)
 * [2026-12-06, 13:12:00](https://soylentnews.org/article.pl?sid=26/12/04/143247&from=rss) - [Ultrasound Reveals Glimpse Into Centuries-Old Language Change](https://soylentnews.org/article.pl?sid=26/12/04/143247&from=rss)
 * [2026-12-06, 08:29:00](https://soylentnews.org/article.pl?sid=26/12/04/142231&from=rss) - [Scientists Enlisted Gamers to Help Uncover Gut Disease Links in Poop Data](https://soylentnews.org/article.pl?sid=26/12/04/142231&from=rss)
-* [2026-12-06, 03:43:00](https://soylentnews.org/article.pl?sid=26/12/03/1916243&from=rss) - [Oxford University Press Crowns 'Slopaganda' Its 2026 Word Of The Year](https://soylentnews.org/article.pl?sid=26/12/03/1916243&from=rss)
 
 ## [Archives](archives/index.md)
 
