@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-16, 05:58:00](https://soylentnews.org/article.pl?sid=26/12/15/1454204&from=rss) - [Society vs Social Control Media: Making Threats is a Weaker Position](https://soylentnews.org/article.pl?sid=26/12/15/1454204&from=rss)
 * [2026-12-16, 01:13:00](https://soylentnews.org/article.pl?sid=26/12/14/1343224&from=rss) - [Distracted by Too Much Gaming](https://soylentnews.org/article.pl?sid=26/12/14/1343224&from=rss)
 * [2026-12-15, 20:28:00](https://soylentnews.org/article.pl?sid=26/12/14/1031203&from=rss) - [UK Plans New Powers To Keep Suspected Hackers On A Tight Leash](https://soylentnews.org/article.pl?sid=26/12/14/1031203&from=rss)
 * [2026-12-15, 15:44:00](https://soylentnews.org/article.pl?sid=26/12/14/1027208&from=rss) - [Agents Used 24X More Tokens Than Us In 2026 – And 9 Other ‘State Of AI’ Findings](https://soylentnews.org/article.pl?sid=26/12/14/1027208&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-07, 03:32:00](https://soylentnews.org/article.pl?sid=26/12/05/2132258&from=rss) - [Flock Cuts 28% Of Its Workforce As Surveillance Backlash Grows](https://soylentnews.org/article.pl?sid=26/12/05/2132258&from=rss)
 * [2026-12-06, 22:43:00](https://soylentnews.org/article.pl?sid=26/12/04/1413222&from=rss) - [South Korean Think Tank Plots How To Preserve Memory Dominance As Chinese Tech Catches Up](https://soylentnews.org/article.pl?sid=26/12/04/1413222&from=rss)
 * [2026-12-06, 17:54:00](https://soylentnews.org/article.pl?sid=26/12/04/145233&from=rss) - [Chinese Crewed Lunar Landing Before 2030](https://soylentnews.org/article.pl?sid=26/12/04/145233&from=rss)
-* [2026-12-06, 13:12:00](https://soylentnews.org/article.pl?sid=26/12/04/143247&from=rss) - [Ultrasound Reveals Glimpse Into Centuries-Old Language Change](https://soylentnews.org/article.pl?sid=26/12/04/143247&from=rss)
 
 ## [Archives](archives/index.md)
 
