@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-17, 19:50:00](https://soylentnews.org/article.pl?sid=26/12/17/0233214&from=rss) - [Talon Gets its Claws Into Royal Navy's Carrier Drone Trials](https://soylentnews.org/article.pl?sid=26/12/17/0233214&from=rss)
 * [2026-12-17, 15:15:00](https://soylentnews.org/article.pl?sid=26/12/17/0229243&from=rss) - [Anthropic Forbids Claude From Being Used to Conjure Hostile Math](https://soylentnews.org/article.pl?sid=26/12/17/0229243&from=rss)
 * [2026-12-17, 10:29:00](https://soylentnews.org/article.pl?sid=26/12/17/0220204&from=rss) - [Congress Passes Legislation Protecting Independence of Library of Congress while Ceding Authorit](https://soylentnews.org/article.pl?sid=26/12/17/0220204&from=rss)
 * [2026-12-17, 05:42:00](https://soylentnews.org/article.pl?sid=26/12/16/0513229&from=rss) - [WhatsApp Adds Scam Alert Feature To Detect And Stop Suspicious Chats](https://soylentnews.org/article.pl?sid=26/12/16/0513229&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-08, 17:28:00](https://soylentnews.org/article.pl?sid=26/12/08/011209&from=rss) - [ARTEX May Be Dangerous, But It's Also Dumb Enough To Hack Itself](https://soylentnews.org/article.pl?sid=26/12/08/011209&from=rss)
 * [2026-12-08, 12:40:00](https://soylentnews.org/article.pl?sid=26/12/08/0051245&from=rss) - [Deepfake Faces Appear “Hyperreal.” These Brain Scans May Explain Why](https://soylentnews.org/article.pl?sid=26/12/08/0051245&from=rss)
 * [2026-12-08, 07:59:00](https://soylentnews.org/article.pl?sid=26/12/08/0049250&from=rss) - [First images from the Nancy Grace Roman Telescope](https://soylentnews.org/article.pl?sid=26/12/08/0049250&from=rss)
-* [2026-12-08, 03:09:00](https://soylentnews.org/article.pl?sid=26/12/07/0053213&from=rss) - [US Official: China Tested A New Kind Of Space Weapon Nobody Else Has](https://soylentnews.org/article.pl?sid=26/12/07/0053213&from=rss)
 
 ## [Archives](archives/index.md)
 
