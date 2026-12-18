@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-18, 20:37:00](https://soylentnews.org/article.pl?sid=26/12/17/2352220&from=rss) - [FDA Approves Unproven Blood Test for Multiple Cancers and the Experts Are Wary](https://soylentnews.org/article.pl?sid=26/12/17/2352220&from=rss)
 * [2026-12-18, 15:49:00](https://soylentnews.org/article.pl?sid=26/12/17/2341201&from=rss) - [AI \"Cloning\" Medical Doctors...for Use in Marketing Research](https://soylentnews.org/article.pl?sid=26/12/17/2341201&from=rss)
 * [2026-12-18, 11:01:00](https://soylentnews.org/article.pl?sid=26/12/17/1750233&from=rss) - [Google and the Billion Dollar School Wall](https://soylentnews.org/article.pl?sid=26/12/17/1750233&from=rss)
 * [2026-12-18, 05:16:00](https://soylentnews.org/article.pl?sid=26/12/17/1748211&from=rss) - [Security Through Obscurity is Over: All Software Must Now be Open Source](https://soylentnews.org/article.pl?sid=26/12/17/1748211&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-09, 14:38:00](https://soylentnews.org/article.pl?sid=26/12/08/1540204&from=rss) - [In-Flight Entertainment Chickens Out Halfway to Doha](https://soylentnews.org/article.pl?sid=26/12/08/1540204&from=rss)
 * [2026-12-09, 12:23:00](https://soylentnews.org/article.pl?sid=26/12/08/1535202&from=rss) - [Are Counter-Strike Players Better at Decision-Making? Faster Brain Processing Seen in Expert Gamers](https://soylentnews.org/article.pl?sid=26/12/08/1535202&from=rss)
 * [2026-12-09, 07:39:00](https://soylentnews.org/article.pl?sid=26/12/08/1532249&from=rss) - [On the Persistence of Lachrymatory Lupines in Cryptography](https://soylentnews.org/article.pl?sid=26/12/08/1532249&from=rss)
-* [2026-12-09, 02:54:00](https://soylentnews.org/article.pl?sid=26/12/08/016234&from=rss) - [Physicists Knock at the Door of the Zeptoverse](https://soylentnews.org/article.pl?sid=26/12/08/016234&from=rss)
 
 ## [Archives](archives/index.md)
 
