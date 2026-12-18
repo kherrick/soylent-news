@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-18, 05:16:00](https://soylentnews.org/article.pl?sid=26/12/17/1748211&from=rss) - [Security Through Obscurity is Over: All Software Must Now be Open Source](https://soylentnews.org/article.pl?sid=26/12/17/1748211&from=rss)
 * [2026-12-18, 00:33:00](https://soylentnews.org/article.pl?sid=26/12/17/1744256&from=rss) - [Congress Passes Law To Bring Back Supersonic Jets Over US Lands](https://soylentnews.org/article.pl?sid=26/12/17/1744256&from=rss)
 * [2026-12-17, 19:50:00](https://soylentnews.org/article.pl?sid=26/12/17/0233214&from=rss) - [Talon Gets its Claws Into Royal Navy's Carrier Drone Trials](https://soylentnews.org/article.pl?sid=26/12/17/0233214&from=rss)
 * [2026-12-17, 15:15:00](https://soylentnews.org/article.pl?sid=26/12/17/0229243&from=rss) - [Anthropic Forbids Claude From Being Used to Conjure Hostile Math](https://soylentnews.org/article.pl?sid=26/12/17/0229243&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-09, 02:54:00](https://soylentnews.org/article.pl?sid=26/12/08/016234&from=rss) - [Physicists Knock at the Door of the Zeptoverse](https://soylentnews.org/article.pl?sid=26/12/08/016234&from=rss)
 * [2026-12-08, 22:02:00](https://soylentnews.org/article.pl?sid=26/12/08/013220&from=rss) - [US at jurisdictional war with Europe over ASML sales on China](https://soylentnews.org/article.pl?sid=26/12/08/013220&from=rss)
 * [2026-12-08, 17:28:00](https://soylentnews.org/article.pl?sid=26/12/08/011209&from=rss) - [ARTEX May Be Dangerous, But It's Also Dumb Enough To Hack Itself](https://soylentnews.org/article.pl?sid=26/12/08/011209&from=rss)
-* [2026-12-08, 12:40:00](https://soylentnews.org/article.pl?sid=26/12/08/0051245&from=rss) - [Deepfake Faces Appear “Hyperreal.” These Brain Scans May Explain Why](https://soylentnews.org/article.pl?sid=26/12/08/0051245&from=rss)
 
 ## [Archives](archives/index.md)
 
