@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-20, 01:02:00](https://soylentnews.org/article.pl?sid=26/12/19/0113234&from=rss) - [The Hidden Global Market Behind Recycling](https://soylentnews.org/article.pl?sid=26/12/19/0113234&from=rss)
 * [2026-12-19, 20:21:00](https://soylentnews.org/article.pl?sid=26/12/18/0033258&from=rss) - [Wikimedia Foundation: AI Tripled Our Hardware Bills in a Year](https://soylentnews.org/article.pl?sid=26/12/18/0033258&from=rss)
 * [2026-12-19, 15:38:00](https://soylentnews.org/article.pl?sid=26/12/18/0029228&from=rss) - [Microsoft Extends Classic Outlook's Life Support to at Least 2035](https://soylentnews.org/article.pl?sid=26/12/18/0029228&from=rss)
 * [2026-12-19, 10:51:00](https://soylentnews.org/article.pl?sid=26/12/18/0022204&from=rss) - [NASA Probe Reveals a Heliosphere Structure We've Never Seen Before](https://soylentnews.org/article.pl?sid=26/12/18/0022204&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-10, 16:57:00](https://soylentnews.org/article.pl?sid=26/12/08/2348205&from=rss) - [Inside the Intel 8087 Chip: Logarithm Algorithms](https://soylentnews.org/article.pl?sid=26/12/08/2348205&from=rss)
 * [2026-12-10, 12:10:00](https://soylentnews.org/article.pl?sid=26/12/08/2346210&from=rss) - [Starlink Raises The Safety Bar, Sending 1,000 Satellites Back To Earth](https://soylentnews.org/article.pl?sid=26/12/08/2346210&from=rss)
 * [2026-12-10, 07:26:00](https://soylentnews.org/article.pl?sid=26/12/08/2343209&from=rss) - [New Research Reveals Iron Age King Was Female](https://soylentnews.org/article.pl?sid=26/12/08/2343209&from=rss)
-* [2026-12-10, 02:39:00](https://soylentnews.org/article.pl?sid=26/12/08/2340243&from=rss) - [After the Lead Detonation in Iowa](https://soylentnews.org/article.pl?sid=26/12/08/2340243&from=rss)
 
 ## [Archives](archives/index.md)
 
