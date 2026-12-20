@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-20, 10:37:00](https://soylentnews.org/article.pl?sid=26/12/19/0119241&from=rss) - [UK Nuclear Fusion Agency Pulls Plug on Microsoft Services After Cyberattack](https://soylentnews.org/article.pl?sid=26/12/19/0119241&from=rss)
 * [2026-12-20, 05:54:00](https://soylentnews.org/article.pl?sid=26/12/19/0116242&from=rss) - [Vikings on Cuba?](https://soylentnews.org/article.pl?sid=26/12/19/0116242&from=rss)
 * [2026-12-20, 01:02:00](https://soylentnews.org/article.pl?sid=26/12/19/0113234&from=rss) - [The Hidden Global Market Behind Recycling](https://soylentnews.org/article.pl?sid=26/12/19/0113234&from=rss)
 * [2026-12-19, 20:21:00](https://soylentnews.org/article.pl?sid=26/12/18/0033258&from=rss) - [Wikimedia Foundation: AI Tripled Our Hardware Bills in a Year](https://soylentnews.org/article.pl?sid=26/12/18/0033258&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-11, 02:23:00](https://soylentnews.org/article.pl?sid=26/12/11/0423254&from=rss) - [Ohio Factory Making GM's EV Batteries Whirs Back To Life After Cyberattack](https://soylentnews.org/article.pl?sid=26/12/11/0423254&from=rss)
 * [2026-12-10, 21:41:00](https://soylentnews.org/article.pl?sid=26/12/08/2353207&from=rss) - [AI Won't Kill Open Source. It'll Just Work The Maintainers Into The Ground](https://soylentnews.org/article.pl?sid=26/12/08/2353207&from=rss)
 * [2026-12-10, 16:57:00](https://soylentnews.org/article.pl?sid=26/12/08/2348205&from=rss) - [Inside the Intel 8087 Chip: Logarithm Algorithms](https://soylentnews.org/article.pl?sid=26/12/08/2348205&from=rss)
-* [2026-12-10, 12:10:00](https://soylentnews.org/article.pl?sid=26/12/08/2346210&from=rss) - [Starlink Raises The Safety Bar, Sending 1,000 Satellites Back To Earth](https://soylentnews.org/article.pl?sid=26/12/08/2346210&from=rss)
 
 ## [Archives](archives/index.md)
 
