@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-21, 10:24:00](https://soylentnews.org/article.pl?sid=26/12/19/196201&from=rss) - [$40M Taxpayer-Funded Grant Awarded to Tesla Gig Factory](https://soylentnews.org/article.pl?sid=26/12/19/196201&from=rss)
 * [2026-12-21, 05:40:00](https://soylentnews.org/article.pl?sid=26/12/19/192236&from=rss) - [Custom AI Chips Could Teach Broadcom's Customers to Cut It Out](https://soylentnews.org/article.pl?sid=26/12/19/192236&from=rss)
 * [2026-12-21, 00:52:00](https://soylentnews.org/article.pl?sid=26/12/19/1854239&from=rss) - [AI Vultures Devour Remains of Bankrupt Companies and Feast on Employee Data](https://soylentnews.org/article.pl?sid=26/12/19/1854239&from=rss)
 * [2026-12-20, 20:06:00](https://soylentnews.org/article.pl?sid=26/12/19/1327235&from=rss) - [Anthropic Wants to Solve Biology. It Needs Scientists’ Help](https://soylentnews.org/article.pl?sid=26/12/19/1327235&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-12, 02:13:00](https://soylentnews.org/article.pl?sid=26/12/12/0256206&from=rss) - [NASA's Mars Odyssey Orbiter Runs Out Of Fuel After 25 Years](https://soylentnews.org/article.pl?sid=26/12/12/0256206&from=rss)
 * [2026-12-11, 21:23:00](https://soylentnews.org/article.pl?sid=26/12/11/0437247&from=rss) - [Is Internet encryption broken?](https://soylentnews.org/article.pl?sid=26/12/11/0437247&from=rss)
 * [2026-12-11, 16:47:00](https://soylentnews.org/article.pl?sid=26/12/11/0430224&from=rss) - [Here's What We Know About China's Recent Test Of A Space Weapon](https://soylentnews.org/article.pl?sid=26/12/11/0430224&from=rss)
-* [2026-12-11, 11:56:00](https://soylentnews.org/article.pl?sid=26/12/11/0426255&from=rss) - [Kodak Revives Microfilm for Long-Term Records Preservation](https://soylentnews.org/article.pl?sid=26/12/11/0426255&from=rss)
 
 ## [Archives](archives/index.md)
 
