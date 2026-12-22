@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-22, 05:22:00](https://soylentnews.org/article.pl?sid=26/12/21/0223240&from=rss) - [1Password to Ditch Corporate Linux Devices After Bogus Job Interview Led to Breach](https://soylentnews.org/article.pl?sid=26/12/21/0223240&from=rss)
 * [2026-12-22, 00:34:00](https://soylentnews.org/article.pl?sid=26/12/21/0217230&from=rss) - [Everyone's Pivoting to Military Space—Except This Deep Space Startup](https://soylentnews.org/article.pl?sid=26/12/21/0217230&from=rss)
 * [2026-12-21, 19:54:00](https://soylentnews.org/article.pl?sid=26/12/21/0210210&from=rss) - [Never-Before-Seen Cyberweapon Used in US Water System Attacks](https://soylentnews.org/article.pl?sid=26/12/21/0210210&from=rss)
 * [2026-12-21, 15:10:00](https://soylentnews.org/article.pl?sid=26/12/19/1912207&from=rss) - [Google Now Shows Only 3 Search Pages Unless You Sign in](https://soylentnews.org/article.pl?sid=26/12/19/1912207&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-12, 21:14:00](https://soylentnews.org/article.pl?sid=26/12/12/0325207&from=rss) - [The US Needs Rare Earth Minerals. This Startup Has A Cleaner Way To Get Them.](https://soylentnews.org/article.pl?sid=26/12/12/0325207&from=rss)
 * [2026-12-12, 16:29:00](https://soylentnews.org/politics/article.pl?sid=26/12/12/0320259&from=rss) - [US Government Loosens Block On Wind Power Approvals](https://soylentnews.org/politics/article.pl?sid=26/12/12/0320259&from=rss)
 * [2026-12-12, 11:43:00](https://soylentnews.org/article.pl?sid=26/12/12/0315247&from=rss) - [Fertility and the iPhone](https://soylentnews.org/article.pl?sid=26/12/12/0315247&from=rss)
-* [2026-12-12, 06:57:00](https://soylentnews.org/article.pl?sid=26/12/12/0310238&from=rss) - [What is Neuralese, the AI ‘Language’ Microsoft is Warning About?](https://soylentnews.org/article.pl?sid=26/12/12/0310238&from=rss)
 
 ## [Archives](archives/index.md)
 
