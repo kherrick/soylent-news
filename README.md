@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-23, 19:15:00](https://soylentnews.org/article.pl?sid=26/12/21/0957227&from=rss) - [TikTok Fined $2 Billion—Largest Yet Under Strict EU Tech Law](https://soylentnews.org/article.pl?sid=26/12/21/0957227&from=rss)
 * [2026-12-23, 14:32:00](https://soylentnews.org/article.pl?sid=26/12/21/0954246&from=rss) - [Sustaining a Very Low Earth Orbit ](https://soylentnews.org/article.pl?sid=26/12/21/0954246&from=rss)
 * [2026-12-23, 09:47:00](https://soylentnews.org/article.pl?sid=26/12/21/0950221&from=rss) - [Dawn of the Age of Distributed Denial of Wallet Attacks](https://soylentnews.org/article.pl?sid=26/12/21/0950221&from=rss)
 * [2026-12-23, 06:42:00](https://soylentnews.org/article.pl?sid=26/12/23/0647249&from=rss) - [RIP: Clint Eastwood 1930-2026](https://soylentnews.org/article.pl?sid=26/12/23/0647249&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-14, 15:58:00](https://soylentnews.org/article.pl?sid=26/12/13/1516250&from=rss) - [Here's How Much Of A Headache Second-Life EV Batteries Have Become](https://soylentnews.org/article.pl?sid=26/12/13/1516250&from=rss)
 * [2026-12-14, 11:13:00](https://soylentnews.org/article.pl?sid=26/12/13/1514253&from=rss) - [Airbus's AI Plan B](https://soylentnews.org/article.pl?sid=26/12/13/1514253&from=rss)
 * [2026-12-14, 06:30:00](https://soylentnews.org/article.pl?sid=26/12/13/1511257&from=rss) - [Voyager 1 Resumes Talking To Engineers After A Computer Reset](https://soylentnews.org/article.pl?sid=26/12/13/1511257&from=rss)
-* [2026-12-14, 01:52:00](https://soylentnews.org/article.pl?sid=26/12/14/022259&from=rss) - [Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died](https://soylentnews.org/article.pl?sid=26/12/14/022259&from=rss)
 
 ## [Archives](archives/index.md)
 
