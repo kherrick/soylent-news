@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-23, 14:32:00](https://soylentnews.org/article.pl?sid=26/12/21/0954246&from=rss) - [Sustaining a Very Low Earth Orbit ](https://soylentnews.org/article.pl?sid=26/12/21/0954246&from=rss)
 * [2026-12-23, 09:47:00](https://soylentnews.org/article.pl?sid=26/12/21/0950221&from=rss) - [Dawn of the Age of Distributed Denial of Wallet Attacks](https://soylentnews.org/article.pl?sid=26/12/21/0950221&from=rss)
 * [2026-12-23, 06:42:00](https://soylentnews.org/article.pl?sid=26/12/23/0647249&from=rss) - [RIP: Clint Eastwood 1930-2026](https://soylentnews.org/article.pl?sid=26/12/23/0647249&from=rss)
 * [2026-12-23, 05:04:00](https://soylentnews.org/article.pl?sid=26/12/21/0945238&from=rss) - [EFF Asks Google To Make AI Overviews Optional For Everyone, Not Just Kids](https://soylentnews.org/article.pl?sid=26/12/21/0945238&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-14, 11:13:00](https://soylentnews.org/article.pl?sid=26/12/13/1514253&from=rss) - [Airbus's AI Plan B](https://soylentnews.org/article.pl?sid=26/12/13/1514253&from=rss)
 * [2026-12-14, 06:30:00](https://soylentnews.org/article.pl?sid=26/12/13/1511257&from=rss) - [Voyager 1 Resumes Talking To Engineers After A Computer Reset](https://soylentnews.org/article.pl?sid=26/12/13/1511257&from=rss)
 * [2026-12-14, 01:52:00](https://soylentnews.org/article.pl?sid=26/12/14/022259&from=rss) - [Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died](https://soylentnews.org/article.pl?sid=26/12/14/022259&from=rss)
-* [2026-12-13, 21:09:00](https://soylentnews.org/article.pl?sid=26/12/13/0152231&from=rss) - [Thieves Steal Thousands Of Payment Cards And Their CVVs In Agentic Attack On Payment Platforms](https://soylentnews.org/article.pl?sid=26/12/13/0152231&from=rss)
 
 ## [Archives](archives/index.md)
 
