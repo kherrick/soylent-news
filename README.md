@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-24, 14:13:00](https://soylentnews.org/article.pl?sid=26/12/22/1915218&from=rss) - [\"Pervert Glasses\" Are Just The Start Of The Wearable Surveillance Nightmare](https://soylentnews.org/article.pl?sid=26/12/22/1915218&from=rss)
 * [2026-12-24, 09:31:00](https://soylentnews.org/article.pl?sid=26/12/22/1912230&from=rss) - [Historic Shipwreck Perfectly Preserved After 150 Years Under Lake Superior](https://soylentnews.org/article.pl?sid=26/12/22/1912230&from=rss)
 * [2026-12-24, 04:46:00](https://soylentnews.org/article.pl?sid=26/12/22/1910230&from=rss) - [Australia Approves A New Spaceport Way Down South With Good Access To Desirable Orbits](https://soylentnews.org/article.pl?sid=26/12/22/1910230&from=rss)
 * [2026-12-24, 00:01:00](https://soylentnews.org/article.pl?sid=26/12/22/198213&from=rss) - [UK Set To Delay Connections To Country’s Electricity Grid](https://soylentnews.org/article.pl?sid=26/12/22/198213&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-15, 11:02:00](https://soylentnews.org/article.pl?sid=26/12/14/1021259&from=rss) - [GTA VI Emulation and the Case of 8,294,400 Black Pixels](https://soylentnews.org/article.pl?sid=26/12/14/1021259&from=rss)
 * [2026-12-15, 06:16:00](https://soylentnews.org/article.pl?sid=26/12/14/026240&from=rss) - [Rotor Sailing Large Cargo Ships](https://soylentnews.org/article.pl?sid=26/12/14/026240&from=rss)
 * [2026-12-15, 01:25:00](https://soylentnews.org/article.pl?sid=26/12/13/0153245&from=rss) - [Airbus Flies Autonomous Helicopter It Thinks Could Become A Mothership For Drones](https://soylentnews.org/article.pl?sid=26/12/13/0153245&from=rss)
-* [2026-12-14, 20:43:00](https://soylentnews.org/article.pl?sid=26/12/13/1519216&from=rss) - [Proton Launches Lumo Code, An Open-Source Coding Agent](https://soylentnews.org/article.pl?sid=26/12/13/1519216&from=rss)
 
 ## [Archives](archives/index.md)
 
