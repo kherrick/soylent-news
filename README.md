@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-24, 04:46:00](https://soylentnews.org/article.pl?sid=26/12/22/1910230&from=rss) - [Australia Approves A New Spaceport Way Down South With Good Access To Desirable Orbits](https://soylentnews.org/article.pl?sid=26/12/22/1910230&from=rss)
 * [2026-12-24, 00:01:00](https://soylentnews.org/article.pl?sid=26/12/22/198213&from=rss) - [UK Set To Delay Connections To Country’s Electricity Grid](https://soylentnews.org/article.pl?sid=26/12/22/198213&from=rss)
 * [2026-12-23, 19:15:00](https://soylentnews.org/article.pl?sid=26/12/21/0957227&from=rss) - [TikTok Fined $2 Billion—Largest Yet Under Strict EU Tech Law](https://soylentnews.org/article.pl?sid=26/12/21/0957227&from=rss)
 * [2026-12-23, 14:32:00](https://soylentnews.org/article.pl?sid=26/12/21/0954246&from=rss) - [Sustaining a Very Low Earth Orbit ](https://soylentnews.org/article.pl?sid=26/12/21/0954246&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-15, 01:25:00](https://soylentnews.org/article.pl?sid=26/12/13/0153245&from=rss) - [Airbus Flies Autonomous Helicopter It Thinks Could Become A Mothership For Drones](https://soylentnews.org/article.pl?sid=26/12/13/0153245&from=rss)
 * [2026-12-14, 20:43:00](https://soylentnews.org/article.pl?sid=26/12/13/1519216&from=rss) - [Proton Launches Lumo Code, An Open-Source Coding Agent](https://soylentnews.org/article.pl?sid=26/12/13/1519216&from=rss)
 * [2026-12-14, 15:58:00](https://soylentnews.org/article.pl?sid=26/12/13/1516250&from=rss) - [Here's How Much Of A Headache Second-Life EV Batteries Have Become](https://soylentnews.org/article.pl?sid=26/12/13/1516250&from=rss)
-* [2026-12-14, 11:13:00](https://soylentnews.org/article.pl?sid=26/12/13/1514253&from=rss) - [Airbus's AI Plan B](https://soylentnews.org/article.pl?sid=26/12/13/1514253&from=rss)
 
 ## [Archives](archives/index.md)
 
