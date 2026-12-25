@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-25, 01:00:00](https://soylentnews.org/article.pl?sid=26/12/22/1933227&from=rss) - [Happy $RELIGIOUS_FESTIVAL to All in Our Community](https://soylentnews.org/article.pl?sid=26/12/22/1933227&from=rss)
 * [2026-12-24, 23:40:00](https://soylentnews.org/article.pl?sid=26/12/22/1921249&from=rss) - [AI Layoffs Could Deprive The UK Of Enough Tax To Pay All The Bills](https://soylentnews.org/article.pl?sid=26/12/22/1921249&from=rss)
 * [2026-12-24, 18:59:00](https://soylentnews.org/article.pl?sid=26/12/22/1918213&from=rss) - ['Techflation' Will Swallow Much Of Next Year's IT Budget Increases](https://soylentnews.org/article.pl?sid=26/12/22/1918213&from=rss)
 * [2026-12-24, 14:13:00](https://soylentnews.org/article.pl?sid=26/12/22/1915218&from=rss) - [\"Pervert Glasses\" Are Just The Start Of The Wearable Surveillance Nightmare](https://soylentnews.org/article.pl?sid=26/12/22/1915218&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-16, 01:13:00](https://soylentnews.org/article.pl?sid=26/12/14/1343224&from=rss) - [Distracted by Too Much Gaming](https://soylentnews.org/article.pl?sid=26/12/14/1343224&from=rss)
 * [2026-12-15, 20:28:00](https://soylentnews.org/article.pl?sid=26/12/14/1031203&from=rss) - [UK Plans New Powers To Keep Suspected Hackers On A Tight Leash](https://soylentnews.org/article.pl?sid=26/12/14/1031203&from=rss)
 * [2026-12-15, 15:44:00](https://soylentnews.org/article.pl?sid=26/12/14/1027208&from=rss) - [Agents Used 24X More Tokens Than Us In 2026 – And 9 Other ‘State Of AI’ Findings](https://soylentnews.org/article.pl?sid=26/12/14/1027208&from=rss)
-* [2026-12-15, 11:02:00](https://soylentnews.org/article.pl?sid=26/12/14/1021259&from=rss) - [GTA VI Emulation and the Case of 8,294,400 Black Pixels](https://soylentnews.org/article.pl?sid=26/12/14/1021259&from=rss)
 
 ## [Archives](archives/index.md)
 
