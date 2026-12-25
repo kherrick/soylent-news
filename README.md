@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-25, 13:50:00](https://soylentnews.org/article.pl?sid=26/12/22/1942230&from=rss) - [UK Awards Rolls-Royce £600M To Design Reactor Factories For British And Australian Subs](https://soylentnews.org/article.pl?sid=26/12/22/1942230&from=rss)
 * [2026-12-25, 09:07:00](https://soylentnews.org/article.pl?sid=26/12/22/1940201&from=rss) - [Congress Is No Longer Reaffirming Support For Its Favorite Rocket](https://soylentnews.org/article.pl?sid=26/12/22/1940201&from=rss)
 * [2026-12-25, 04:26:00](https://soylentnews.org/article.pl?sid=26/12/22/1936257&from=rss) - [Exchange Online To Start Blocking SMTP Basic Auth In January](https://soylentnews.org/article.pl?sid=26/12/22/1936257&from=rss)
 * [2026-12-25, 01:00:00](https://soylentnews.org/article.pl?sid=26/12/22/1933227&from=rss) - [Happy $RELIGIOUS_FESTIVAL to All in Our Community](https://soylentnews.org/article.pl?sid=26/12/22/1933227&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-16, 15:25:00](https://soylentnews.org/article.pl?sid=26/12/16/057253&from=rss) - [Chernobyl Fungus Eats Radioactivity?](https://soylentnews.org/article.pl?sid=26/12/16/057253&from=rss)
 * [2026-12-16, 10:42:00](https://soylentnews.org/article.pl?sid=26/12/15/157217&from=rss) - [Memory Price Relief Could Arrive In Early 2027 As Device Demand Slumps](https://soylentnews.org/article.pl?sid=26/12/15/157217&from=rss)
 * [2026-12-16, 05:58:00](https://soylentnews.org/article.pl?sid=26/12/15/1454204&from=rss) - [Society vs Social Control Media: Making Threats is a Weaker Position](https://soylentnews.org/article.pl?sid=26/12/15/1454204&from=rss)
-* [2026-12-16, 01:13:00](https://soylentnews.org/article.pl?sid=26/12/14/1343224&from=rss) - [Distracted by Too Much Gaming](https://soylentnews.org/article.pl?sid=26/12/14/1343224&from=rss)
 
 ## [Archives](archives/index.md)
 
