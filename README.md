@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-26, 04:00:00](https://soylentnews.org/article.pl?sid=26/12/25/0540206&from=rss) - [One Of The Most Intricate Planetary Missions Ever Stung By Its Own Complexity](https://soylentnews.org/article.pl?sid=26/12/25/0540206&from=rss)
 * [2026-12-25, 23:20:00](https://soylentnews.org/article.pl?sid=26/12/25/0453238&from=rss) - [Caution: That Typeface Could be Hazardous to Your Driving](https://soylentnews.org/article.pl?sid=26/12/25/0453238&from=rss)
 * [2026-12-25, 18:38:00](https://soylentnews.org/article.pl?sid=26/12/25/0449245&from=rss) - [What is Fluctuation Engineering? How Light in the Dark Can Reshape Materials](https://soylentnews.org/article.pl?sid=26/12/25/0449245&from=rss)
 * [2026-12-25, 13:50:00](https://soylentnews.org/article.pl?sid=26/12/22/1942230&from=rss) - [UK Awards Rolls-Royce £600M To Design Reactor Factories For British And Australian Subs](https://soylentnews.org/article.pl?sid=26/12/22/1942230&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-17, 05:42:00](https://soylentnews.org/article.pl?sid=26/12/16/0513229&from=rss) - [WhatsApp Adds Scam Alert Feature To Detect And Stop Suspicious Chats](https://soylentnews.org/article.pl?sid=26/12/16/0513229&from=rss)
 * [2026-12-17, 00:51:00](https://soylentnews.org/article.pl?sid=26/12/16/0512224&from=rss) - [Samsung Takes A Chill Bill: $14.5 Billion For Datacenter Cooling Outfit Modexus](https://soylentnews.org/article.pl?sid=26/12/16/0512224&from=rss)
 * [2026-12-16, 20:19:00](https://soylentnews.org/article.pl?sid=26/12/16/0510217&from=rss) - [AI May Have Become Dangerously Radioactive, Microsoft President Warns](https://soylentnews.org/article.pl?sid=26/12/16/0510217&from=rss)
-* [2026-12-16, 15:25:00](https://soylentnews.org/article.pl?sid=26/12/16/057253&from=rss) - [Chernobyl Fungus Eats Radioactivity?](https://soylentnews.org/article.pl?sid=26/12/16/057253&from=rss)
 
 ## [Archives](archives/index.md)
 
