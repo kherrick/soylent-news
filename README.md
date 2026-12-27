@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-27, 03:47:00](https://soylentnews.org/article.pl?sid=26/12/25/1540238&from=rss) - [Imagine a Social Network Without the Surveillance](https://soylentnews.org/article.pl?sid=26/12/25/1540238&from=rss)
 * [2026-12-26, 23:04:00](https://soylentnews.org/article.pl?sid=26/12/25/1535246&from=rss) - [What Happens to Your Data When Two Tech Companies Merge?](https://soylentnews.org/article.pl?sid=26/12/25/1535246&from=rss)
 * [2026-12-26, 18:20:00](https://soylentnews.org/article.pl?sid=26/12/25/1531256&from=rss) - [Bleak Short-Term CPU and RAM Prospects](https://soylentnews.org/article.pl?sid=26/12/25/1531256&from=rss)
 * [2026-12-26, 16:31:00](https://soylentnews.org/breakingnews/article.pl?sid=26/12/26/1612255&from=rss) - [Debian's anacron Package Includes Backdoor](https://soylentnews.org/breakingnews/article.pl?sid=26/12/26/1612255&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-18, 11:01:00](https://soylentnews.org/article.pl?sid=26/12/17/1750233&from=rss) - [Google and the Billion Dollar School Wall](https://soylentnews.org/article.pl?sid=26/12/17/1750233&from=rss)
 * [2026-12-18, 05:16:00](https://soylentnews.org/article.pl?sid=26/12/17/1748211&from=rss) - [Security Through Obscurity is Over: All Software Must Now be Open Source](https://soylentnews.org/article.pl?sid=26/12/17/1748211&from=rss)
 * [2026-12-18, 00:33:00](https://soylentnews.org/article.pl?sid=26/12/17/1744256&from=rss) - [Congress Passes Law To Bring Back Supersonic Jets Over US Lands](https://soylentnews.org/article.pl?sid=26/12/17/1744256&from=rss)
-* [2026-12-17, 19:50:00](https://soylentnews.org/article.pl?sid=26/12/17/0233214&from=rss) - [Talon Gets its Claws Into Royal Navy's Carrier Drone Trials](https://soylentnews.org/article.pl?sid=26/12/17/0233214&from=rss)
 
 ## [Archives](archives/index.md)
 
