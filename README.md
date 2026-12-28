@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-28, 12:06:00](https://soylentnews.org/article.pl?sid=26/12/27/0510203&from=rss) - [Orbital Data Centers Face Questions About the Night Sky](https://soylentnews.org/article.pl?sid=26/12/27/0510203&from=rss)
 * [2026-12-28, 08:28:00](https://soylentnews.org/breakingnews/article.pl?sid=26/12/28/0831201&from=rss) - [US Has Launched Miitary Strike Against Cuba](https://soylentnews.org/breakingnews/article.pl?sid=26/12/28/0831201&from=rss)
 * [2026-12-28, 07:14:00](https://soylentnews.org/article.pl?sid=26/12/27/055216&from=rss) - [Congressional Christmas Crackdown On Chinese Chip Sales May As Well Have Been An Empty Box](https://soylentnews.org/article.pl?sid=26/12/27/055216&from=rss)
 * [2026-12-28, 02:32:00](https://soylentnews.org/article.pl?sid=26/12/27/0254204&from=rss) - [Solaris Gets Closer to a Final Sunset as Oracle Ends Support for All but One Version](https://soylentnews.org/article.pl?sid=26/12/27/0254204&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-20, 01:02:00](https://soylentnews.org/article.pl?sid=26/12/19/0113234&from=rss) - [The Hidden Global Market Behind Recycling](https://soylentnews.org/article.pl?sid=26/12/19/0113234&from=rss)
 * [2026-12-19, 20:21:00](https://soylentnews.org/article.pl?sid=26/12/18/0033258&from=rss) - [Wikimedia Foundation: AI Tripled Our Hardware Bills in a Year](https://soylentnews.org/article.pl?sid=26/12/18/0033258&from=rss)
 * [2026-12-19, 15:38:00](https://soylentnews.org/article.pl?sid=26/12/18/0029228&from=rss) - [Microsoft Extends Classic Outlook's Life Support to at Least 2035](https://soylentnews.org/article.pl?sid=26/12/18/0029228&from=rss)
-* [2026-12-19, 10:51:00](https://soylentnews.org/article.pl?sid=26/12/18/0022204&from=rss) - [NASA Probe Reveals a Heliosphere Structure We've Never Seen Before](https://soylentnews.org/article.pl?sid=26/12/18/0022204&from=rss)
 
 ## [Archives](archives/index.md)
 
