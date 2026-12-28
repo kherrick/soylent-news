@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-28, 21:31:00](https://soylentnews.org/article.pl?sid=26/12/27/0513225&from=rss) - [Former Acorn Bigwig On Taking The BBC Micro To Market](https://soylentnews.org/article.pl?sid=26/12/27/0513225&from=rss)
 * [2026-12-28, 16:40:00](https://soylentnews.org/article.pl?sid=26/12/27/0511224&from=rss) - [Renewable Power Growth and the Grid Behind It](https://soylentnews.org/article.pl?sid=26/12/27/0511224&from=rss)
 * [2026-12-28, 12:06:00](https://soylentnews.org/article.pl?sid=26/12/27/0510203&from=rss) - [Orbital Data Centers Face Questions About the Night Sky](https://soylentnews.org/article.pl?sid=26/12/27/0510203&from=rss)
 * [2026-12-28, 08:28:00](https://soylentnews.org/breakingnews/article.pl?sid=26/12/28/0831201&from=rss) - [US Has Launched Miitary Strike Against Cuba](https://soylentnews.org/breakingnews/article.pl?sid=26/12/28/0831201&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-20, 10:37:00](https://soylentnews.org/article.pl?sid=26/12/19/0119241&from=rss) - [UK Nuclear Fusion Agency Pulls Plug on Microsoft Services After Cyberattack](https://soylentnews.org/article.pl?sid=26/12/19/0119241&from=rss)
 * [2026-12-20, 05:54:00](https://soylentnews.org/article.pl?sid=26/12/19/0116242&from=rss) - [Vikings on Cuba?](https://soylentnews.org/article.pl?sid=26/12/19/0116242&from=rss)
 * [2026-12-20, 01:02:00](https://soylentnews.org/article.pl?sid=26/12/19/0113234&from=rss) - [The Hidden Global Market Behind Recycling](https://soylentnews.org/article.pl?sid=26/12/19/0113234&from=rss)
-* [2026-12-19, 20:21:00](https://soylentnews.org/article.pl?sid=26/12/18/0033258&from=rss) - [Wikimedia Foundation: AI Tripled Our Hardware Bills in a Year](https://soylentnews.org/article.pl?sid=26/12/18/0033258&from=rss)
 
 ## [Archives](archives/index.md)
 
