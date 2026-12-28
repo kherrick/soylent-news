@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-28, 02:32:00](https://soylentnews.org/article.pl?sid=26/12/27/0254204&from=rss) - [Solaris Gets Closer to a Final Sunset as Oracle Ends Support for All but One Version](https://soylentnews.org/article.pl?sid=26/12/27/0254204&from=rss)
 * [2026-12-27, 21:44:00](https://soylentnews.org/article.pl?sid=26/12/27/0238202&from=rss) - [California Cops Arrest Cargo Thieves Accused of Stealing Nvidia Chips Worth $200M](https://soylentnews.org/article.pl?sid=26/12/27/0238202&from=rss)
 * [2026-12-27, 17:57:00](https://soylentnews.org/article.pl?sid=26/12/26/1618253&from=rss) - [Whistleblower: AI Air Traffic Control System Increases Risk ‘Planes Will Crash Into Other Planes'](https://soylentnews.org/article.pl?sid=26/12/26/1618253&from=rss)
 * [2026-12-27, 13:16:00](https://soylentnews.org/article.pl?sid=26/12/26/1610234&from=rss) - [FSF: Are You a Verified Human?](https://soylentnews.org/article.pl?sid=26/12/26/1610234&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-19, 10:51:00](https://soylentnews.org/article.pl?sid=26/12/18/0022204&from=rss) - [NASA Probe Reveals a Heliosphere Structure We've Never Seen Before](https://soylentnews.org/article.pl?sid=26/12/18/0022204&from=rss)
 * [2026-12-19, 06:04:00](https://soylentnews.org/article.pl?sid=26/12/18/0016208&from=rss) - [Bot Traffic Grew 94% in 2026, Says Cloudflare – but the Internet Isn't Dead Yet](https://soylentnews.org/article.pl?sid=26/12/18/0016208&from=rss)
 * [2026-12-19, 01:21:00](https://soylentnews.org/article.pl?sid=26/12/18/003210&from=rss) - [Cisco Says Belgian Copyright Law is Offside and Has Pulled OpenDNS](https://soylentnews.org/article.pl?sid=26/12/18/003210&from=rss)
-* [2026-12-18, 20:37:00](https://soylentnews.org/article.pl?sid=26/12/17/2352220&from=rss) - [FDA Approves Unproven Blood Test for Multiple Cancers and the Experts Are Wary](https://soylentnews.org/article.pl?sid=26/12/17/2352220&from=rss)
 
 ## [Archives](archives/index.md)
 
