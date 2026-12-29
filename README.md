@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-29, 11:46:00](https://soylentnews.org/article.pl?sid=26/12/28/1437245&from=rss) - [Ukraine Claims US Parts Are Powering Russia's New Dan-T Missiles](https://soylentnews.org/article.pl?sid=26/12/28/1437245&from=rss)
 * [2026-12-29, 07:04:00](https://soylentnews.org/article.pl?sid=26/12/28/1435245&from=rss) - [\"Avoid Americanisms\": Drowning in AI Complaints, UK Judge Suggests Better Prompts](https://soylentnews.org/article.pl?sid=26/12/28/1435245&from=rss)
 * [2026-12-29, 02:20:00](https://soylentnews.org/article.pl?sid=26/12/28/1431255&from=rss) - [Turning Plastic Waste Into Food Ingredients: What the Process Must Show](https://soylentnews.org/article.pl?sid=26/12/28/1431255&from=rss)
 * [2026-12-28, 21:31:00](https://soylentnews.org/article.pl?sid=26/12/27/0513225&from=rss) - [Former Acorn Bigwig On Taking The BBC Micro To Market](https://soylentnews.org/article.pl?sid=26/12/27/0513225&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-21, 00:52:00](https://soylentnews.org/article.pl?sid=26/12/19/1854239&from=rss) - [AI Vultures Devour Remains of Bankrupt Companies and Feast on Employee Data](https://soylentnews.org/article.pl?sid=26/12/19/1854239&from=rss)
 * [2026-12-20, 20:06:00](https://soylentnews.org/article.pl?sid=26/12/19/1327235&from=rss) - [Anthropic Wants to Solve Biology. It Needs Scientists’ Help](https://soylentnews.org/article.pl?sid=26/12/19/1327235&from=rss)
 * [2026-12-20, 15:20:00](https://soylentnews.org/article.pl?sid=26/12/19/0122239&from=rss) - [NemesIIS Worm Comes Alive, Hunts and Infects Unpatched Microsoft IIS Servers](https://soylentnews.org/article.pl?sid=26/12/19/0122239&from=rss)
-* [2026-12-20, 10:37:00](https://soylentnews.org/article.pl?sid=26/12/19/0119241&from=rss) - [UK Nuclear Fusion Agency Pulls Plug on Microsoft Services After Cyberattack](https://soylentnews.org/article.pl?sid=26/12/19/0119241&from=rss)
 
 ## [Archives](archives/index.md)
 
