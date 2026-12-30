@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-30, 12:25:00](https://soylentnews.org/article.pl?sid=26/12/28/1716210&from=rss) - [Scientists Predict Magnetic Structure of Materials for Spintronics](https://soylentnews.org/article.pl?sid=26/12/28/1716210&from=rss)
 * [2026-12-30, 06:43:00](https://soylentnews.org/article.pl?sid=26/12/28/1714215&from=rss) - [Former Microsoft Tester Recalls the 49-Day Windows Printing Bug](https://soylentnews.org/article.pl?sid=26/12/28/1714215&from=rss)
 * [2026-12-30, 02:03:00](https://soylentnews.org/article.pl?sid=26/12/28/1712241&from=rss) - [More Than 70% of the Rare Earth Elements in Aluminum Refinery Waste May be Recoverable](https://soylentnews.org/article.pl?sid=26/12/28/1712241&from=rss)
 * [2026-12-29, 21:18:00](https://soylentnews.org/article.pl?sid=26/12/28/179215&from=rss) - [ISS Astronauts Partially Repair Cooling System During Second Spacewalk](https://soylentnews.org/article.pl?sid=26/12/28/179215&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-22, 00:34:00](https://soylentnews.org/article.pl?sid=26/12/21/0217230&from=rss) - [Everyone's Pivoting to Military Space—Except This Deep Space Startup](https://soylentnews.org/article.pl?sid=26/12/21/0217230&from=rss)
 * [2026-12-21, 19:54:00](https://soylentnews.org/article.pl?sid=26/12/21/0210210&from=rss) - [Never-Before-Seen Cyberweapon Used in US Water System Attacks](https://soylentnews.org/article.pl?sid=26/12/21/0210210&from=rss)
 * [2026-12-21, 15:10:00](https://soylentnews.org/article.pl?sid=26/12/19/1912207&from=rss) - [Google Now Shows Only 3 Search Pages Unless You Sign in](https://soylentnews.org/article.pl?sid=26/12/19/1912207&from=rss)
-* [2026-12-21, 10:24:00](https://soylentnews.org/article.pl?sid=26/12/19/196201&from=rss) - [$40M Taxpayer-Funded Grant Awarded to Tesla Gig Factory](https://soylentnews.org/article.pl?sid=26/12/19/196201&from=rss)
 
 ## [Archives](archives/index.md)
 
