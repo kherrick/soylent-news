@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-31, 21:46:00](https://soylentnews.org/article.pl?sid=26/12/29/2018233&from=rss) - [Hundreds of Research Papers Present Data Made by a Random Number Generator](https://soylentnews.org/article.pl?sid=26/12/29/2018233&from=rss)
 * [2026-12-31, 17:08:00](https://soylentnews.org/article.pl?sid=26/12/29/1950214&from=rss) - [Red Eyes: Two Faint Little Red Dots May be Hiding in an Ordinary Early Galaxy](https://soylentnews.org/article.pl?sid=26/12/29/1950214&from=rss)
 * [2026-12-31, 12:17:00](https://soylentnews.org/article.pl?sid=26/12/29/1943254&from=rss) - [Anthropic Under Fire for Hoovering Up Metadata on Claude Users](https://soylentnews.org/article.pl?sid=26/12/29/1943254&from=rss)
 * [2026-12-31, 07:31:00](https://soylentnews.org/article.pl?sid=26/12/29/1932229&from=rss) - [Not All Doom-and-Gloom: World Health Appears to be Improving](https://soylentnews.org/article.pl?sid=26/12/29/1932229&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-23, 06:42:00](https://soylentnews.org/article.pl?sid=26/12/23/0647249&from=rss) - [RIP: Clint Eastwood 1930-2026](https://soylentnews.org/article.pl?sid=26/12/23/0647249&from=rss)
 * [2026-12-23, 05:04:00](https://soylentnews.org/article.pl?sid=26/12/21/0945238&from=rss) - [EFF Asks Google To Make AI Overviews Optional For Everyone, Not Just Kids](https://soylentnews.org/article.pl?sid=26/12/21/0945238&from=rss)
 * [2026-12-23, 00:21:00](https://soylentnews.org/article.pl?sid=26/12/21/0940230&from=rss) - [Drone Swarm Use Comms Based on Dolphin Comms While Hunting Subs](https://soylentnews.org/article.pl?sid=26/12/21/0940230&from=rss)
-* [2026-12-22, 19:37:00](https://soylentnews.org/article.pl?sid=26/12/21/0251242&from=rss) - [Google AI Engineer Quits Over AI Fears](https://soylentnews.org/article.pl?sid=26/12/21/0251242&from=rss)
 
 ## [Archives](archives/index.md)
 
