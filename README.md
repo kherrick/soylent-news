@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-31, 02:49:00](https://soylentnews.org/article.pl?sid=26/12/29/1930238&from=rss) - [Springer Nature Journals Offline for Five Days After Cybersecurity Incident](https://soylentnews.org/article.pl?sid=26/12/29/1930238&from=rss)
 * [2026-12-30, 22:01:00](https://soylentnews.org/article.pl?sid=26/12/29/0532208&from=rss) - [US Unseals Indictment Unmasking Two Allegedly Key ShinyHunters Hackers](https://soylentnews.org/article.pl?sid=26/12/29/0532208&from=rss)
 * [2026-12-30, 17:16:00](https://soylentnews.org/article.pl?sid=26/12/29/0527248&from=rss) - [Netgear Router EOL Notice](https://soylentnews.org/article.pl?sid=26/12/29/0527248&from=rss)
 * [2026-12-30, 12:25:00](https://soylentnews.org/article.pl?sid=26/12/28/1716210&from=rss) - [Scientists Predict Magnetic Structure of Materials for Spintronics](https://soylentnews.org/article.pl?sid=26/12/28/1716210&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-22, 14:53:00](https://soylentnews.org/article.pl?sid=26/12/21/0235224&from=rss) - [Not Network Problems: Here's What Caused Most Internet Outages in 2026](https://soylentnews.org/article.pl?sid=26/12/21/0235224&from=rss)
 * [2026-12-22, 10:07:00](https://soylentnews.org/article.pl?sid=26/12/21/0229205&from=rss) - [China Can Have Our AI Chip Hand-Me-Downs When We've Outgrown Them, Says Uncle Sam's Bean Counter](https://soylentnews.org/article.pl?sid=26/12/21/0229205&from=rss)
 * [2026-12-22, 05:22:00](https://soylentnews.org/article.pl?sid=26/12/21/0223240&from=rss) - [1Password to Ditch Corporate Linux Devices After Bogus Job Interview Led to Breach](https://soylentnews.org/article.pl?sid=26/12/21/0223240&from=rss)
-* [2026-12-22, 00:34:00](https://soylentnews.org/article.pl?sid=26/12/21/0217230&from=rss) - [Everyone's Pivoting to Military Space—Except This Deep Space Startup](https://soylentnews.org/article.pl?sid=26/12/21/0217230&from=rss)
 
 ## [Archives](archives/index.md)
 
