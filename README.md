@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2026-12-31, 12:17:00](https://soylentnews.org/article.pl?sid=26/12/29/1943254&from=rss) - [Anthropic Under Fire for Hoovering Up Metadata on Claude Users](https://soylentnews.org/article.pl?sid=26/12/29/1943254&from=rss)
 * [2026-12-31, 07:31:00](https://soylentnews.org/article.pl?sid=26/12/29/1932229&from=rss) - [Not All Doom-and-Gloom: World Health Appears to be Improving](https://soylentnews.org/article.pl?sid=26/12/29/1932229&from=rss)
 * [2026-12-31, 02:49:00](https://soylentnews.org/article.pl?sid=26/12/29/1930238&from=rss) - [Springer Nature Journals Offline for Five Days After Cybersecurity Incident](https://soylentnews.org/article.pl?sid=26/12/29/1930238&from=rss)
 * [2026-12-30, 22:01:00](https://soylentnews.org/article.pl?sid=26/12/29/0532208&from=rss) - [US Unseals Indictment Unmasking Two Allegedly Key ShinyHunters Hackers](https://soylentnews.org/article.pl?sid=26/12/29/0532208&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-23, 00:21:00](https://soylentnews.org/article.pl?sid=26/12/21/0940230&from=rss) - [Drone Swarm Use Comms Based on Dolphin Comms While Hunting Subs](https://soylentnews.org/article.pl?sid=26/12/21/0940230&from=rss)
 * [2026-12-22, 19:37:00](https://soylentnews.org/article.pl?sid=26/12/21/0251242&from=rss) - [Google AI Engineer Quits Over AI Fears](https://soylentnews.org/article.pl?sid=26/12/21/0251242&from=rss)
 * [2026-12-22, 14:53:00](https://soylentnews.org/article.pl?sid=26/12/21/0235224&from=rss) - [Not Network Problems: Here's What Caused Most Internet Outages in 2026](https://soylentnews.org/article.pl?sid=26/12/21/0235224&from=rss)
-* [2026-12-22, 10:07:00](https://soylentnews.org/article.pl?sid=26/12/21/0229205&from=rss) - [China Can Have Our AI Chip Hand-Me-Downs When We've Outgrown Them, Says Uncle Sam's Bean Counter](https://soylentnews.org/article.pl?sid=26/12/21/0229205&from=rss)
 
 ## [Archives](archives/index.md)
 
