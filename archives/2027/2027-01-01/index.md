@@ -1,0 +1,7 @@
+# [Soylent News](../../../README.md)
+
+## [Archives](../../index.md) for [2027](../index.md)
+
+### [Archives](../../index.md) for [2027-01-01](index.md)
+
+* [2027-01-01, 00:00:00](https://soylentnews.org/article.pl?sid=26/12/31/1357226&from=rss) - [HAPPY NEW YEAR 2027!](https://soylentnews.org/article.pl?sid=26/12/31/1357226&from=rss)
