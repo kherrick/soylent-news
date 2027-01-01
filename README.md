@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2027-01-01, 07:16:00](https://soylentnews.org/article.pl?sid=26/12/31/038239&from=rss) - [Scientists Turned Fish Cells Into Lasers](https://soylentnews.org/article.pl?sid=26/12/31/038239&from=rss)
 * [2027-01-01, 02:32:00](https://soylentnews.org/article.pl?sid=26/12/31/0254259&from=rss) - [Pentagon Removes Chinese RAM Manufacturer CXMT From its Blacklist](https://soylentnews.org/article.pl?sid=26/12/31/0254259&from=rss)
 * [2027-01-01, 00:00:00](https://soylentnews.org/article.pl?sid=26/12/31/1357226&from=rss) - [HAPPY NEW YEAR 2027!](https://soylentnews.org/article.pl?sid=26/12/31/1357226&from=rss)
 * [2026-12-31, 21:46:00](https://soylentnews.org/article.pl?sid=26/12/29/2018233&from=rss) - [Hundreds of Research Papers Present Data Made by a Random Number Generator](https://soylentnews.org/article.pl?sid=26/12/29/2018233&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-23, 19:15:00](https://soylentnews.org/article.pl?sid=26/12/21/0957227&from=rss) - [TikTok Fined $2 Billion—Largest Yet Under Strict EU Tech Law](https://soylentnews.org/article.pl?sid=26/12/21/0957227&from=rss)
 * [2026-12-23, 14:32:00](https://soylentnews.org/article.pl?sid=26/12/21/0954246&from=rss) - [Sustaining a Very Low Earth Orbit ](https://soylentnews.org/article.pl?sid=26/12/21/0954246&from=rss)
 * [2026-12-23, 09:47:00](https://soylentnews.org/article.pl?sid=26/12/21/0950221&from=rss) - [Dawn of the Age of Distributed Denial of Wallet Attacks](https://soylentnews.org/article.pl?sid=26/12/21/0950221&from=rss)
-* [2026-12-23, 06:42:00](https://soylentnews.org/article.pl?sid=26/12/23/0647249&from=rss) - [RIP: Clint Eastwood 1930-2026](https://soylentnews.org/article.pl?sid=26/12/23/0647249&from=rss)
 
 ## [Archives](archives/index.md)
 
