@@ -1,5 +1,6 @@
 # [Soylent News](https://kherrick.github.io/soylent-news/)
 
+* [2027-01-02, 02:13:00](https://soylentnews.org/article.pl?sid=26/12/31/074237&from=rss) - [Research Shows Risk-Taking Behavior Precedes Increased Alcohol Consumption, Not Vice Versa](https://soylentnews.org/article.pl?sid=26/12/31/074237&from=rss)
 * [2027-01-01, 21:30:00](https://soylentnews.org/article.pl?sid=26/12/31/071203&from=rss) - [SpaceX Unveils Plans to Sling Satellites at the the Moon](https://soylentnews.org/article.pl?sid=26/12/31/071203&from=rss)
 * [2027-01-01, 16:46:00](https://soylentnews.org/article.pl?sid=26/12/31/0317235&from=rss) - [Freenet 1.0 Arrives After 27 Years, Without Built-In Anonymity](https://soylentnews.org/article.pl?sid=26/12/31/0317235&from=rss)
 * [2027-01-01, 12:00:00](https://soylentnews.org/article.pl?sid=26/12/31/0313250&from=rss) - [NASA's Curiosity Mars Rover Sets Record for Longest-Operating Surface Mission](https://soylentnews.org/article.pl?sid=26/12/31/0313250&from=rss)
@@ -49,7 +50,6 @@
 * [2026-12-24, 14:13:00](https://soylentnews.org/article.pl?sid=26/12/22/1915218&from=rss) - [\"Pervert Glasses\" Are Just The Start Of The Wearable Surveillance Nightmare](https://soylentnews.org/article.pl?sid=26/12/22/1915218&from=rss)
 * [2026-12-24, 09:31:00](https://soylentnews.org/article.pl?sid=26/12/22/1912230&from=rss) - [Historic Shipwreck Perfectly Preserved After 150 Years Under Lake Superior](https://soylentnews.org/article.pl?sid=26/12/22/1912230&from=rss)
 * [2026-12-24, 04:46:00](https://soylentnews.org/article.pl?sid=26/12/22/1910230&from=rss) - [Australia Approves A New Spaceport Way Down South With Good Access To Desirable Orbits](https://soylentnews.org/article.pl?sid=26/12/22/1910230&from=rss)
-* [2026-12-24, 00:01:00](https://soylentnews.org/article.pl?sid=26/12/22/198213&from=rss) - [UK Set To Delay Connections To Country’s Electricity Grid](https://soylentnews.org/article.pl?sid=26/12/22/198213&from=rss)
 
 ## [Archives](archives/index.md)
 
